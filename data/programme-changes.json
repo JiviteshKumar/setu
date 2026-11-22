@@ -32,12 +32,40 @@
     "detectedAt": "2026-11-15T12:25:52.437Z"
    }
   ],
+  "3799": [
+   {
+    "field": "Application deadline",
+    "before": "For applicants with a visa requirement with a Bachelor's degree from abroad who do not yet have a visa for Germany: • 15 May to 15 July for the summer semester of the following year • 15 November to 15 February for the winter semester of the respective year For Germans, applicants without a visa requirement or who already have a visa for Germany (with a Bachelor's degree from Germany or abroad): • 15 May to 15 December for the summer semester of the following year • 15 November to 15 June for the winter semester of the respective year",
+    "after": "For all applicants with international Bachelor's degrees (or equivalent) exclusively via uni-assist: • 15 May to 15 August for the summer semester of the following year • 15 November to 15 February for the winter semester of the respective year For applicants with German Bachelor's degrees via the application portal Apollo: • 15 May to 15 November for the summer semester of the following year • 15 November to 15 May for the winter semester of the respective year",
+    "detectedAt": "2026-11-22T13:01:25.953Z"
+   },
+   {
+    "field": "Admission requirements",
+    "before": "The programme accommodates a limited number of candidates per semester, thus guaranteeing an exclusive and high-quality education. An extraordinary level of commitment, proactivity, self-discipline and the ability to work well under pressure are expected of candidates.\nFor admission to the programme, a professional academic degree (Bachelor's or equivalent) is required in the areas of computer science, mathematics, natural sciences or engineering. The application should demonstrate sufficient knowledge of concepts, methods and tools in the field of computer science. Such knowledge is usually acquired in a four-year computer science course with at least 65% computer science content. Applicants who have already graduated from a first-level degree course of study in mathematical/scientific subjects or engineering can be admitted to the programme provided that the first-level degree course of study had a computer science content of, as a rule, at least 50%. They may also have to perform additional assignments, to be specified on an individual basis, worth up to 12 ECTS credits. Admission is based solely on credentials and academic excellence.\nFor your application to be reviewed by our admissions committee, a grade point average (GPA) of 2.5 or better on the German grading scale (1=excellent to 5=fail) is necessary. Grades from other countries are converted to the German equivalent by applying the \"Bavarian formula\". You can check if your GPA meets this criterion by performing the conversion yourself:\nNMax is maximum possible grade of your university's grading system.\nNMin is lowest passing grade of your university's grading system.\nNd is your GPA which needs to be mapped to the German grading scale.\nYour German-equivalent GPA = 1 + (3*[(Nmax-Nd)/(NMax - NMin)]).\nFor example, if NMax = 100, NMin = 60 and Nd = 78.2, then the equivalent score on the German scale is equal to 1 + (3 X [(100 - 78.2)/(100 - 60)]) which evaluates to 2.635. As the GPA in this example is greater than 2.5, it would not meet the given criterion.",
+    "after": "The programme accommodates a limited number of candidates per semester, thus guaranteeing an exclusive and high-quality education. An extraordinary level of commitment, proactivity, self-discipline and the ability to work well under pressure are expected of candidates.\nFor admission to the programme, a professional academic degree (Bachelor's or equivalent) is required in the areas of computer science, mathematics, natural sciences or engineering. The application should demonstrate sufficient knowledge of concepts, methods and tools in the field of computer science. Such knowledge is usually acquired in a four-year computer science course with at least 65% computer science content. Applicants who have already graduated from a first-level degree course of study in mathematical/scientific subjects or engineering can be admitted to the programme provided that the first-level degree course of study had a computer science content of, as a rule, at least 50%. They may also have to perform additional assignments, to be specified on an individual basis, worth up to 12 ECTS credits. Admission is based solely on credentials and academic excellence.\nFrom the application for the 2027/28 winter semester onwards, there will no longer be a minimum grade point average (GPA) requirement. However, the GPA based on the German grading scale (1=excellent to 5=failed) will still be taken into account in the selection process. Grades from other countries are converted to the German equivalent by applying the \"Bavarian formula\". You can check if your GPA meets this criterion by performing the conversion yourself:\nNMax is maximum possible grade of your university's grading system.\nNMin is lowest passing grade of your university's grading system.\nNd is your GPA which needs to be mapped to the German grading scale.\nYour German-equivalent GPA = 1 + (3*[(Nmax-Nd)/(NMax - NMin)]).\nFor example, if NMax = 100, NMin = 60 and Nd = 78.2, then the equivalent score on the German scale is equal to 1 + (3 X [(100 - 78.2)/(100 - 60)]) which evaluates to 2.635. As the GPA in this example is greater than 2.5, it would not meet the given criterion.",
+    "detectedAt": "2026-11-22T13:01:25.953Z"
+   }
+  ],
   "3820": [
    {
     "field": "Application deadline",
     "before": "The following is valid for applicants from: • EU countries • Iceland • Norway • Liechtenstein For the winter semester: 1 March - 15 July The following is valid for applicants from: non-EU countries For the winter semester: 1 March - 1 May",
     "after": "The following is valid for applicants from: • EU countries • Iceland • Norway • Liechtenstein For the winter semester: 16 January 2027 - 15 July 2027 The following is valid for applicants from: non-EU countries For the winter semester: 16 January 2027 - 15 February 2027",
     "detectedAt": "2026-11-08T11:55:31.084Z"
+   }
+  ],
+  "3833": [
+   {
+    "field": "Application deadline",
+    "before": "The following is valid for applicants from: all countries For the summer semester: 15 October - 1 December The following is valid for applicants from: all countries For the winter semester: 15 April - 15 June",
+    "after": "The following is valid for applicants from: all countries For the summer semester: 15 October - 1 December",
+    "detectedAt": "2026-11-22T13:01:25.953Z"
+   },
+   {
+    "field": "Intakes",
+    "before": "winter, summer",
+    "after": "summer",
+    "detectedAt": "2026-11-22T13:01:25.953Z"
    }
   ],
   "3972": [
@@ -68,6 +96,26 @@
     "before": "Applicants must have completed a Bachelor's degree or university diploma in the field of electrical engineering, mechanical engineering or mechatronics, or a comparable relevant degree programme with a predominance of engineering sciences, computer science or software engineering. The degree must include at least 10 ECTS credits in computer science-related modules. The final grade must be better than or equivalent to the German grade 2.5.\nUniversity certificates must indicate the final grade and include all university end of year exam certificates with individual grades. All certificates must be accompanied by an explanation of the grading system. Copies must be officially authenticated.",
     "after": "Applicants must have completed a Bachelor's degree or university diploma in the field of electrical engineering, mechanical engineering or mechatronics, or a comparable relevant degree programme with a predominance of engineering sciences, computer science or software engineering. The degree must include at least 10 ECTS credits in computer science-related modules.\nUniversity certificates must indicate the final grade and include all university end of year exam certificates with individual grades. All certificates must be accompanied by an explanation of the grading system. Copies must be officially authenticated.",
     "detectedAt": "2026-11-01T11:50:59.137Z"
+   },
+   {
+    "field": "Application deadline",
+    "before": "The following is valid for applicants from: EU countries For the summer semester: until 31 January The following is valid for applicants from: non-EU countries For the summer semester: until 15 November The following is valid for applicants from: EU countries For the winter semester: until 30 June The following is valid for applicants from: non-EU countries For the winter semester: until 15 May",
+    "after": "The following is valid for applicants from: non-EU countries For the winter semester: 16 October - 15 April The following is valid for applicants from: EU countries For the winter semester: 15 May - 30 June The following is valid for applicants from: non-EU countries For the summer semester: 16 April - 15 October The following is valid for applicants from: EU countries For the summer semester: 1 December - 31 January",
+    "detectedAt": "2026-11-22T13:01:25.953Z"
+   }
+  ],
+  "4142": [
+   {
+    "field": "Application deadline",
+    "before": "Winter semester (regular start of studies) • Application period: 1 January to 28 February (especially recommended for non-EU applicants to allow sufficient time for the visa application) • Application period: 1 January to 30 April (deadline for all students, EU and non-EU applicants) Summer semester Application period: 1 August - 31 October Please note that starting your studies in the summer semester means an extension of the study period by the first semester (five semesters duration of studies).",
+    "after": "Application period: 1 January to 28 February (especially recommended for non-EU applicants to allow sufficient time for the visa application) • Application period: 1 January to 30 April (deadline for all students, EU and non-EU applicants)",
+    "detectedAt": "2026-11-22T13:01:25.953Z"
+   },
+   {
+    "field": "Intakes",
+    "before": "winter, summer",
+    "after": "winter",
+    "detectedAt": "2026-11-22T13:01:25.953Z"
    }
   ],
   "4159": [
@@ -204,6 +252,14 @@
     "detectedAt": "2026-11-01T11:50:59.137Z"
    }
   ],
+  "5616": [
+   {
+    "field": "Admission requirements",
+    "before": "Applicants need a Bachelor's in Computer Science or in a comparable Bachelor's programme. When submitting the application, we will check whether the Bachelor's degree fulfils this requirement. It is important that applicants have a solid background in the following areas: The Bachelor's programme should contain at least 20 credits in Software Engineering, at least 20 credits in Theoretical Computer Science, at least 15 credits in Technical Informatics and at least 15 credits in Basic Mathematics of Computer Science.\nThe Bachelor's grade must be below 3.0 in the German system (where 1.0 is best).\nInternational applicants from non-EU countries need to provide a \" GRE Revised General Test \" certificate or a \" digital master test (dMat) \" certificate. The required scores are at least 157 points in \"Quantitative Reasoning\" and at least 4.0 points in \"Analytical Writing\". The required overall score for the dMat is a percentile rank of at least 50. An exception is only possible if the Bachelor's grade is very good, i.e. if converted to the German system, the Bachelor's grade needs to be below the threshold of 1.8.",
+    "after": "Applicants need a Bachelor's in Computer Science or in a comparable Bachelor's programme. When submitting the application, we will check whether the Bachelor's degree fulfils this requirement. It is important that applicants have a solid background in the following areas: The Bachelor's programme should contain at least 20 credits in Software Engineering, at least 20 credits in Theoretical Computer Science, at least 15 credits in Technical Informatics and at least 15 credits in Basic Mathematics of Computer Science.\nInternational applicants from non-EU countries need to provide a \" GRE Revised General Test \" certificate or a \" digital master test (dMat) Computer Science \" certificate (not the dMat General Academic Module). The required scores for the GRE are at least 157 points in \"Quantitative Reasoning\" and at least 4.0 points in \"Analytical Writing\". The required overall score for the dMat is 50% of the achievable points. An exception is only possible if the Bachelor's grade is very good, i.e. if converted to the German system, the Bachelor's grade needs to be below the threshold of 1.8.",
+    "detectedAt": "2026-11-22T13:01:25.953Z"
+   }
+  ],
   "5664": [
    {
     "field": "Tuition fee",
@@ -266,6 +322,14 @@
     "detectedAt": "2026-10-18T09:08:57.729Z"
    }
   ],
+  "8996": [
+   {
+    "field": "Admission requirements",
+    "before": "It is compulsory to show mathematical proficiency and substantial knowledge in computer systems to gain admission in the course. With reference to our examination order (§3), these items are checked only by the amount of classes in the relevant directions in your BSc curriculum.\nAdditional experience (whether from non-academic courses or from work experience) will be disregarded for formal reasons.",
+    "after": "It is compulsory to show mathematical proficiency and substantial knowledge in computer systems to gain admission in the course. With reference to our examination order (§3), these items are checked only by the amount of classes in the relevant directions in your BSc curriculum.\nAdditional experience (whether from non-academic courses or from work experience) will be disregarded for formal reasons.\nEnglish language skills at level C1 can also be certified by a GRE with the following results:\n• Verbal Reasoning: 150\n• Quantitative Reasoning: 160\n• Analytical Writing: 3\nRelaxed conditions apply as to §3 (4) for students with a German degree.",
+    "detectedAt": "2026-11-22T13:01:25.953Z"
+   }
+  ],
   "9011": [
    {
     "field": "Application deadline",
@@ -302,6 +366,14 @@
     "before": "The Mobile Robotics study programme addresses highly motivated students with an excellent Bachelor’s degree in computer science, geodesy, or related subjects such as electrical engineering, applied mathematics, or similar. Students are expected to have a background in mathematics, programming (e.g. Python), and basic engineering skills.\nIn detail applicants must fulfil the following requirements according to § 5 of the Examination Regulations of the Master's Programme Mobile Robotics.\nThe university degree must have been completed with a grade of at least 2.5 (minimum grade is subject to change). The grade is calculated using the modified Bavarian formula during the application process.\nIn detail, students must submit proof of the following:\n• a total of at least 18 credits from mathematics\n• a total of at least 6 credits from programming\n• Additional achievements from at least one of the subject areas\n• mathematics\n• programming\n• engineering sciences\n• physics\n• computer science or\n• geodesy\nStudents must achieve in total at least 26 credits from the areas 3.1 - 3.6.\n• An academic thesis worth at least 10 credits .\nBefore you apply, please check the requirements carefully.",
     "after": "The programme addresses highly motivated students with an excellent Bachelor’s degree in computer science, geodesy, or related subjects such as electrical engineering, applied mathematics, or similar. Students are expected to have a background in mathematics, programming (e.g. Python), and basic engineering skills.\nWe expect a minimum average BSc grade of 2.0 (German University grading system). The grade is calculated using the modified Bavarian formula during the application process.\nIn detail, students must submit proof of the following:\n• a total of at least 24 credits from mathematics\n• a total of at least 6 credits from programming\n• Additional achievements from at least one of the subject areas\n• mathematics\n• programming\n• engineering sciences\n• physics\n• computer science or\n• geodesy\nStudents must achieve in total at least 26 credits from the areas 3.1 - 3.6.\n• An academic thesis worth at least 10 credits .\nBefore you apply, please check the requirements carefully.\nGRE Test\nStudents with a European Bachelor's degree are not required to submit a GRE test. All other students are requested to submit a GRE test. Minimum recommended GRE test scores are:\n• Quantitative Reasoning: 160 points\n• Verbal Reasoning: 145 points\n• Analytical Writing: 3 points\nFurther Requirements\nStudents with BSc degrees from non-European countries that administer nationwide university entrance exams (such as the JEE in India or the Gaokao in China) are asked to submit their results as part of their application. In particular, this means:\n• India : Students must submit their Joint Entrance Examination Advanced (JEE Advanced) results, including the All India Rank (AIR), with their application.\n• China : Students must submit their Gaokao results with their application.\n• Pakistan : Students are asked to submit their ECAT (Engineering College Admission Test) or their university-specific entry test results.",
     "detectedAt": "2026-11-01T11:50:59.137Z"
+   }
+  ],
+  "10401": [
+   {
+    "field": "Admission requirements",
+    "before": "The degree programme is admission-restricted, meaning that only a limited number of places are available. To apply, you must meet the following admission requirements:\n• Degree of at least six semesters of a Bachelor's degree programme (or equivalent degree) with at least 180 credit points in a business or related degree programme with qualifying examination results at a German or foreign university that is at least equivalent to a German university of applied sciences degree AND successful completion of the \"Graduate Management Admission Test\" (GMAT Exam) with at least 505 points, provided the Bachelor's degree was obtained outside the European Higher Education Area EHEA\n• An overall grade of the Bachelor's degree (or equivalent degree) of at least 2.5\n• Sufficient knowledge of the English language\n• Application is possible before graduation if no more than 40 credits remain outstanding.\nPlease refer to the Admission and Examination Regulations for detailed information on the admission requirements and programme content before submitting your application.",
+    "after": "The degree programme is admission-restricted, meaning that only a limited number of places are available. To apply, you must meet the following admission requirements:\n• Degree of at least six semesters of a Bachelor's degree programme (or equivalent degree) with at least 180 credit points in a business or related degree programme with qualifying examination results at a German or foreign university that is at least equivalent to a German university of applied sciences degree AND successful completion of the \"Graduate Management Admission Test\" (GMAT Exam) with at least 505 points, provided the Bachelor's degree was obtained outside the European Higher Education Area EHEA\n• An overall grade of the Bachelor's degree (or equivalent degree) of at least 2.5\n• Sufficient knowledge of the English language (University entrance qualification from an English-medium school, or ≥180 ECTS in an English-medium degree [Diploma Supplement/MOI certificate], or a graded B2 test/certificate, or university B2 exam, or a passed B2 English module [5 CP, grade ≥2.5]. A-level proof or placement test is insufficient.)\n• Application is possible before graduation if no more than 40 credits remain outstanding.\nPlease refer to the Admission and Examination Regulations for detailed information on the admission requirements and programme content before submitting your application.",
+    "detectedAt": "2026-11-22T13:01:25.953Z"
    }
   ],
   "10435": [
@@ -366,6 +438,14 @@
     "detectedAt": "2026-11-08T11:55:31.084Z"
    }
   ],
+  "11038": [
+   {
+    "field": "Listing",
+    "before": "Listed in the DAAD database",
+    "after": "No longer listed — check the university website",
+    "detectedAt": "2026-11-22T13:01:25.953Z"
+   }
+  ],
   "11152": [
    {
     "field": "Listing",
@@ -380,6 +460,20 @@
     "before": "The following is valid for applicants from: all countries For the summer semester: 1 November - 30 November",
     "after": "The following is valid for applicants from: all countries For the summer semester: 1 November - 31 January",
     "detectedAt": "2026-11-15T12:25:52.437Z"
+   }
+  ],
+  "11274": [
+   {
+    "field": "Semester contribution",
+    "before": "82 EUR per semester",
+    "after": "82 EUR student services fee (Studierendenwerkbeitrag) per semester for all students",
+    "detectedAt": "2026-11-22T13:01:25.953Z"
+   },
+   {
+    "field": "Admission requirements",
+    "before": "Please find all admission requirements here under the topic of \"Admission\".",
+    "after": "Information on admission\nThe Computational and Experimental Physics Master's programme at the Ohm has the following admission requirements:\n• A Bachelor's degree in Applied Mathematics and Physics from the Ohm, or a Bachelor's degree in Applied Mathematics with Focus Engineering from the THWS, with a final grade of 2.7 or better.\n• OR: A comparable undergraduate degree with at least 210 ECTS credits (including a minimum of 20 ECTS in physics, covering quantum mechanics, and a minimum of 20 ECTS in mathematics, covering numerical analysis), with a final grade of 2.7 or better.\n• If you do not yet meet all requirements or have fewer than 210 ECTS credits, the following measures may still lead to admission after consultation with the examination board:\n• Fulfilling conditional requirements to make up for missing knowledge\n• Completing a 20-week internship in a relevant field (if your previous studies were purely theoretical without practical modules)\n• Providing proof of at least six months of relevant professional experience\n• If your grades need to be converted to the German grading system, you must provide evidence that you rank among the top 50% of your graduating class.\n• Evidence of English language proficiency (language certificate) at B2 level (CEFR).\nPlease find all admission requirements here under the topic of \"Admission\".",
+    "detectedAt": "2026-11-22T13:01:25.953Z"
    }
   ]
  }
