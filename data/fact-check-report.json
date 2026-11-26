@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-11-25T13:19:36.394Z",
+ "checkedAt": "2026-11-26T12:56:26.840Z",
  "facts": 21,
  "sources": 30,
  "skipped": [
@@ -7,94 +7,78 @@
  ],
  "problems": [
   {
-   "source": "https://www.gesetze-im-internet.de/bmg/__17.html",
-   "problem": "source unreachable: fetch failed (UND_ERR_CONNECT_TIMEOUT)"
-  },
-  {
-   "source": "https://www.gesetze-im-internet.de/sgb_5/__5.html",
-   "problem": "source unreachable: fetch failed (UND_ERR_CONNECT_TIMEOUT)"
-  },
-  {
    "source": "https://www.hochschulkompass.de/hochschulen/downloads.html",
    "problem": "source unreachable: HTTP 503"
-  },
-  {
-   "source": "https://www.gesetze-im-internet.de/vwgo/__70.html",
-   "problem": "source unreachable: fetch failed (UND_ERR_CONNECT_TIMEOUT)"
-  },
-  {
-   "source": "https://www.gesetze-im-internet.de/vwgo/__58.html",
-   "problem": "source unreachable: fetch failed (UND_ERR_CONNECT_TIMEOUT)"
   }
  ],
  "status": {
   "dmat-who": {
-   "lastOk": "2026-11-25T13:19:36.394Z"
+   "lastOk": "2026-11-26T12:56:26.840Z"
   },
   "dmat-format": {
-   "lastOk": "2026-11-25T13:19:36.394Z"
+   "lastOk": "2026-11-26T12:56:26.840Z"
   },
   "dmat-score": {
-   "lastOk": "2026-11-25T13:19:36.394Z"
+   "lastOk": "2026-11-26T12:56:26.840Z"
   },
   "dmat-fee-dates": {
-   "lastOk": "2026-11-25T13:19:36.394Z"
+   "lastOk": "2026-11-26T12:56:26.840Z"
   },
   "blocked-account": {
-   "lastOk": "2026-11-25T13:19:36.394Z"
+   "lastOk": "2026-11-26T12:56:26.840Z"
   },
   "visa-portal-aps": {
-   "lastOk": "2026-11-25T13:19:36.394Z"
+   "lastOk": "2026-11-26T12:56:26.840Z"
   },
   "remonstration": {
-   "lastOk": "2026-11-25T13:19:36.394Z"
+   "lastOk": "2026-11-26T12:56:26.840Z"
   },
   "work-limit": {
-   "lastOk": "2026-11-25T13:19:36.394Z"
+   "lastOk": "2026-11-26T12:56:26.840Z"
   },
   "job-search-after": {
-   "lastOk": "2026-11-25T13:19:36.394Z"
+   "lastOk": "2026-11-26T12:56:26.840Z"
   },
   "anmeldung": {
-   "lastOk": "2026-11-24T14:02:13.023Z"
+   "lastOk": "2026-11-26T12:56:26.840Z"
   },
   "student-insurance-30": {
-   "lastOk": "2026-11-24T14:02:13.023Z"
+   "lastOk": "2026-11-26T12:56:26.840Z"
   },
   "bw-fees": {
-   "lastOk": "2026-11-25T13:19:36.394Z"
+   "lastOk": "2026-11-26T12:56:26.840Z"
   },
   "tum-fees": {
-   "lastOk": "2026-11-25T13:19:36.394Z"
+   "lastOk": "2026-11-26T12:56:26.840Z"
   },
   "aps-process": {
-   "lastOk": "2026-11-25T13:19:36.394Z"
+   "lastOk": "2026-11-26T12:56:26.840Z"
   },
   "deutschlandstipendium": {
-   "lastOk": "2026-11-25T13:19:36.394Z"
+   "lastOk": "2026-11-26T12:56:26.840Z"
   },
   "daad-scholarships": {
-   "lastOk": "2026-11-25T13:19:36.394Z"
+   "lastOk": "2026-11-26T12:56:26.840Z"
   },
   "blue-card": {
-   "lastOk": "2026-11-25T13:19:36.394Z"
+   "lastOk": "2026-11-26T12:56:26.840Z"
   },
   "final-fail": {
-   "lastOk": "2026-11-25T13:19:36.394Z"
+   "lastOk": "2026-11-26T12:56:26.840Z"
   },
   "dw-german": {
-   "lastOk": "2026-11-25T13:19:36.394Z"
+   "lastOk": "2026-11-26T12:56:26.840Z"
   },
   "objection-deadline": {
-   "lastOk": "2026-11-24T14:02:13.023Z"
+   "lastOk": "2026-11-26T12:56:26.840Z"
   },
   "rundfunk-fee": {
-   "lastOk": "2026-11-25T13:19:36.394Z"
+   "lastOk": "2026-11-26T12:56:26.840Z"
   }
  },
  "live": {
   "dmat-who": {
-   "at": "2026-11-25T13:19:36.394Z",
+   "at": "2026-11-26T12:56:26.840Z",
    "sections": [
     {
      "source": "apsDmat",
@@ -116,7 +100,7 @@
    ]
   },
   "dmat-format": {
-   "at": "2026-11-25T13:19:36.394Z",
+   "at": "2026-11-26T12:56:26.840Z",
    "sections": [
     {
      "source": "dmatSite",
@@ -130,7 +114,7 @@
    ]
   },
   "dmat-score": {
-   "at": "2026-11-25T13:19:36.394Z",
+   "at": "2026-11-26T12:56:26.840Z",
    "sections": [
     {
      "source": "apsDmat",
@@ -144,7 +128,7 @@
    ]
   },
   "dmat-fee-dates": {
-   "at": "2026-11-25T13:19:36.394Z",
+   "at": "2026-11-26T12:56:26.840Z",
    "sections": [
     {
      "source": "dmatSite",

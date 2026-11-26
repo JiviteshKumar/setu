@@ -1,6 +1,6 @@
 dMAT – Academic Evaluation Center
 Digital Master Test (dMAT) for selected Master’s applicants in India
-Published on: 29 June 2026 · Last updated: 06 November 2026
+Published on: 29 June 2026 · Last updated: 26 November 2026
 APS India would like to inform applicants about the upcoming introduction of the Digital Master Test (dMAT) as an additional element in the APS documentation for selected groups of Master’s applicants in India.
 The dMAT is a standardized academic aptitude test for Master’s applicants. It is being introduced step by step as an additional element in the APS documentation for selected applicant groups. This allows APS India and g.a.s.t. to implement the new procedure in a structured manner.
 Confirmed dMAT Test Dates for 2027
@@ -31,12 +31,14 @@ Further operational details will be published on the dMAT website:
 https://www.d-mat.de/en/dmat-in-india/
 FAQ – dMAT for Master’s applicants in India
 Who has to take the dMAT?
+All degrees titled B.Tech or B.Eng (regardless of specialization).
 Which applicants are not affected?
 The following applicants are not required to take the dMAT under the current procedure:
 students applying for Bachelor’s programs in Germany
 Bachelor students who have not yet completed at least 5 semesters in a 3-year program or at least 7 semesters in a 4-year program
 applicants whose previous degree does not fall within one of the selected fields
 applicants participating in officially confirmed exchange, double-degree or university partnership programs
+applicants who have passed the JEE Main and JEE Advanced examinations
 I studied a related or mixed subject. How do I know whether I am affected?
 To determine whether the dMAT requirement applies to your program, please apply the following criteria:
 Degree Title Rule: All B.Tech and B.Eng degrees are subject to the dMAT requirement, regardless of the specific specialization or field.
@@ -143,6 +145,7 @@ Whom should I contact for APS-related questions?
 For questions regarding the APS procedure, document verification, affected applicant groups, exemptions and APS documentation, please contact APS India:
 Whom should I contact for dMAT-related questions?
 For questions regarding dMAT registration, payment, test center booking, test format, technical requirements, test day procedures and result download, please contact g.a.s.t.:
+Addition of dMAT exemption for applicants who have passed both the JEE Main and JEE Advanced examinations; alignment of the discipline list and explanatory paragraph under FAQ A with the upper Who is affected? section.
 Refinement of affected fields of study: explicit inclusion of Tourism, Travel, and Hospitality as a distinct category; clarification for Engineering degrees across all nomenclatures (e.g., BS Research or B.Voc in Engineering tracks); clarification of dMAT requirements for integrated Bachelor-Master and dual-degree programs.
 Announcement of confirmed test dates (16 January 2027 and 13 March 2027); opening of online registration via the g.a.s.t. portal; publication of the updated list of affected fields of study (including all B.Tech / B.Eng degrees, Commerce/Economics, Business/Management); inclusion of explicit guidance regarding program-level UGC recognition requirements.
 Advance notice regarding the conclusion of the first dMAT session; initial announcement of upcoming test windows in mid-January and mid-March 2027 for applicants targeting the Winter Semester 2027/28 intake; notice that affected study fields and registration details would be updated shortly.
