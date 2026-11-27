@@ -1,15 +1,4 @@
 {
- "apsDmat": {
-  "key": "apsDmat",
-  "sourceName": "APS India – dMAT for selected Master's applicants",
-  "url": "https://aps-india.de/dmat/",
-  "added": [
-   "Addition of dMAT exemption for applicants who have passed both the JEE Main and JEE Advanced examinations; alignment of the discipline list and explanatory paragraph under FAQ A with the upper Who is affected? section."
-  ],
-  "removed": [],
-  "brokenFacts": [],
-  "firstSeen": "2026-11-26T12:56:26.606Z"
- },
  "tumFees": {
   "key": "tumFees",
   "sourceName": "TUM – tuition fees for students from non-EU countries",
@@ -17,6 +6,15 @@
   "added": [],
   "removed": [],
   "brokenFacts": [],
-  "firstSeen": "2026-11-26T12:56:26.606Z"
+  "firstSeen": "2026-11-27T12:55:51.270Z"
+ },
+ "daadScholarships": {
+  "key": "daadScholarships",
+  "sourceName": "DAAD scholarship database",
+  "url": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/",
+  "added": [],
+  "removed": [],
+  "brokenFacts": [],
+  "firstSeen": "2026-11-27T12:55:51.270Z"
  }
 }

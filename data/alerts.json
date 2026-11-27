@@ -216,6 +216,29 @@
      "A scholarship that connects"
     ]
    }
+  },
+  {
+   "id": "auto-apsDmat-2026-11-26",
+   "publishedAt": "2026-11-27T12:55:51.270Z",
+   "title": "Changed: APS India – dMAT for selected Master's applicants",
+   "summary": "The official page changed (noticed on 26 Nov 2026 and still the same a day later). The changed lines are quoted below word for word; open the page for the full context.",
+   "severity": "info",
+   "audience": [
+    "planning"
+   ],
+   "sources": [
+    {
+     "name": "APS India – dMAT for selected Master's applicants",
+     "url": "https://aps-india.de/dmat/"
+    }
+   ],
+   "kind": "detected",
+   "quotes": {
+    "added": [
+     "Addition of dMAT exemption for applicants who have passed both the JEE Main and JEE Advanced examinations; alignment of the discipline list and explanatory paragraph under FAQ A with the upper Who is affected? section."
+    ],
+    "removed": []
+   }
   }
  ]
 }
