@@ -1,5 +1,5 @@
 {
- "builtAt": "2026-11-22T13:01:26.054Z",
+ "builtAt": "2026-11-29T13:24:57.774Z",
  "unmatchedOrFlagged": [
   {
    "id": 6527,
@@ -730,8 +730,8 @@
   {
    "id": 11069,
    "programme": "Master of Science in Sustainable Energy and Hydrogen Infrastructures",
-   "university": "Ruhr-Universität Bochum",
-   "issue": "matched to Ruhr-Universität Bochum (Bochum) via university link, but DAAD city is Düsseldorf — branch campus?"
+   "university": "TU Dortmund University",
+   "issue": "matched to Technische Universität Dortmund (Dortmund) via university link, but DAAD city is Düsseldorf — branch campus?"
   },
   {
    "id": 9680,
@@ -3413,19 +3413,19 @@
    ]
   },
   {
-   "id": 3965,
-   "name": "Master of Science in Aerospace Engineering",
-   "university": "Technical University of Munich",
-   "checks": [
-    "This course appears to be taught in Singapore, not in Germany. Check the location on the course website."
-   ]
-  },
-  {
    "id": 7775,
    "name": "Master of Science in Aerospace Engineering",
    "university": "Technical University of Darmstadt",
    "checks": [
     "The deadline is written as free text with conditions, so we don't convert it into a date. Read the original wording carefully and confirm on the course website."
+   ]
+  },
+  {
+   "id": 3965,
+   "name": "Master of Science in Aerospace Engineering",
+   "university": "Technical University of Munich",
+   "checks": [
+    "This course appears to be taught in Singapore, not in Germany. Check the location on the course website."
    ]
   },
   {
@@ -4245,17 +4245,17 @@
    ]
   },
   {
-   "id": 9044,
+   "id": 3669,
    "name": "Mathematics (MSc)",
-   "university": "Marburg University",
+   "university": "University of Göttingen",
    "checks": [
     "The deadline is written as free text with conditions, so we don't convert it into a date. Read the original wording carefully and confirm on the course website."
    ]
   },
   {
-   "id": 3669,
+   "id": 9044,
    "name": "Mathematics (MSc)",
-   "university": "University of Göttingen",
+   "university": "Marburg University",
    "checks": [
     "The deadline is written as free text with conditions, so we don't convert it into a date. Read the original wording carefully and confirm on the course website."
    ]

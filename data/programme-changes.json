@@ -274,6 +274,14 @@
     "detectedAt": "2026-11-01T11:50:59.137Z"
    }
   ],
+  "6243": [
+   {
+    "field": "Admission requirements",
+    "before": "• Bachelor's degree (or equivalent) in process engineering or a similar technical field\nNOTE: Applicants whose Bachelor's degree consists of 180 credit points (ECTS) must acquire another 30 credit points during the first semester of their studies. The faculty decides which courses must be completed. Applicants will receive a provisional enrolment for one semester in order to complete the missing 30 credit points. At the end of the first semester, the faculty will inform the Student Registrar's Office whether the missing credit points have been acquired, and students who have successfully acquired the missing credit points may continue with their studies.\n• Graduate Record Examination (GRE) for applicants who do not have a Bachelor's qualification from an EU country\n• Proof of English language ability if English is not your first language (see language requirements)\nUni-assist (VPD) ( www.uni-assist.de ): Students who completed their school education outside Germany must have their high school and Bachelor's certificates checked by uni-assist and receive a VPD BEFORE applying to the HAW Hamburg. The VPD from uni-assist must be uploaded as part of the application process at HAW Hamburg. Please be advised that the uni-assist VPD process can take six to eight weeks, so please apply early.\nMore information about the academic requirements can be found here: https://www.haw-hamburg.de/en/master-process-engineering/ .\nShould you have additional questions, please write to the Admissions Office: master-applications@haw-hamburg.de .",
+    "after": "• Bachelor's degree (or equivalent) in process engineering or a similar technical field\nNOTE: Applicants whose Bachelor's degree consists of 180 credit points (ECTS) must acquire another 30 credit points during the first semester of their studies. The faculty decides which courses must be completed. Applicants will receive a provisional enrolment for one semester in order to complete the missing 30 credit points. At the end of the first semester, the faculty will inform the Student Registrar's Office whether the missing credit points have been acquired, and students who have successfully acquired the missing credit points may continue with their studies.\n• Proof of English language ability if English is not your first language (see language requirements)\nuni-assist (VPD) ( www.uni-assist.de ): Students who completed their school education outside Germany must have their high school and Bachelor's certificates checked by uni-assist and receive a VPD BEFORE applying to the HAW Hamburg. The VPD from uni-assist must be uploaded as part of the application process at HAW Hamburg. Please be advised that the uni-assist VPD process can take six to eight weeks, so please apply early.\nMore information about the academic requirements can be found here: https://www.haw-hamburg.de/en/master-process-engineering/ .\nShould you have additional questions, please write to the Admissions Office: master-applications@haw-hamburg.de .",
+    "detectedAt": "2026-11-29T13:24:57.671Z"
+   }
+  ],
   "7030": [
    {
     "field": "English requirement",
@@ -368,6 +376,32 @@
     "detectedAt": "2026-11-01T11:50:59.137Z"
    }
   ],
+  "10345": [
+   {
+    "field": "Application deadline",
+    "before": "The following is valid for applicants from: all countries For the winter semester: 2 May - 15 July The following is valid for applicants from: all countries For the summer semester: 15 November - 15 December",
+    "after": "The following is valid for applicants from: all countries For the winter semester: 30 April - 15 June The following is valid for applicants from: all countries For the summer semester: 1 December 2026 - 17 January 2027",
+    "detectedAt": "2026-11-29T13:24:57.671Z"
+   },
+   {
+    "field": "English requirement",
+    "before": "B2 required, please provide an official language certificate, e.g.: • TOEIC: 785 • Reading: 385 • Listening: 400 • TOEFL iBT (before 2026): 80 • telc English: telc English B2 • PTE Academic: 65 • Cambridge English Qualifications: B2 First • IELTS Academic: 6.5",
+    "after": "B2 required, please provide an official language certificate, e.g.: • TOEIC: 785 • Reading: 385 • Listening: 400 • TOEFL iBT (before 2026): 72 • telc English: telc English B2 • PTE Academic: 59 • Cambridge English Qualifications: B2 First • IELTS Academic: 6.5",
+    "detectedAt": "2026-11-29T13:24:57.671Z"
+   },
+   {
+    "field": "German requirement",
+    "before": "No minimum language level required",
+    "after": "A1 required, please provide an official language certificate, e.g.: • telc Deutsch: telc Deutsch A1 • ÖSD Zertifikat: A1 • Goethe-Zertifikat: Goethe-Zertifikat A1",
+    "detectedAt": "2026-11-29T13:24:57.671Z"
+   },
+   {
+    "field": "Admission requirements",
+    "before": "Bachelor's Degree and Grade Average\nApplicants must have completed a Bachelor's degree in Electrical and Information Engineering, Mechatronics, or Computer Engineering.\nThe Bachelor’s degree must have above-average results. The grade point average for admission is 2.69 or better according to the German grading system. If you have a foreign Bachelor’s degree, a preliminary review documentation (VPD) from uni-assist is required.\nECTS\nApplicants should have achieved at least 210 ECTS credit points in their undergraduate studies. Degree holders with degrees of at least 180 credit points (or equivalent, i.e. university degrees comprising of six semesters) can be granted provisional admission to the degree programme. They are required to attain the missing credit points within one year of the commencement of studies.\nVPD from uni-assist\nIn order to apply for the Master's programme, candidates with a first degree from a non-German institute will have to prove that their Bachelor’s degree is equivalent to a German first degree. THA conducts the admission of applicants with foreign university entrance qualifications together with uni-assist, who validates all your certificates and transcripts of your educational records. Prior to your application to us, please request a so-called Preliminary Review Documentation (German abbreviation: VPD) as soon as possible, as it can take four to six weeks to receive it . You can find all relevant information (costs, etc.) at the uni-assist website: www.uni-assist.de .\nLetter of Motivation\nPlease include a Letter of Motivation taking the following aspects into account:\n• Motivation for studying the Master's programme in \"Electrical Engineering\"\n• Reasons for choosing to study in Augsburg and Germany\n• Description of existing competencies and new skills and abilities to be acquired during the Master's programme\nA handbook with course-specific, detailed information on the application procedure and required documentation can be found on our website: https://www.tha.de/en/Electrical-Engineering/MEE.html .",
+    "after": "Bachelor's Degree and Grade Average\nApplicants must have completed a Bachelor's degree in Electrical and Information Engineering, Mechatronics, or Computer Engineering.\nThe grade point average for admission is 2.69 or better according to the German grading system. If you have a foreign Bachelor’s degree, a preliminary review documentation (VPD) from uni-assist is required.\nECTS\nApplicants should have achieved at least 210 ECTS credit points in their undergraduate studies. Degree holders with degrees of at least 180 credit points (or equivalent, i.e. university degrees comprising of six semesters) can be granted provisional admission to the degree programme. They are required to attain the missing credit points within one year of the commencement of studies.\nVPD from uni-assist\nIn order to apply for the Master's programme, candidates with a first degree from a non-German institute will have to prove that their Bachelor’s degree is equivalent to a German first degree. THA conducts the admission of applicants with foreign university entrance qualifications together with uni-assist, who validates all your certificates and transcripts of your educational records. Prior to your application to us, please request a so-called Preliminary Review Documentation (German abbreviation: VPD) as soon as possible, as it can take four to six weeks to receive it . You can find all relevant information at the uni-assist website: www.uni-assist.de .\nLetter of Motivation\nPlease include a Letter of Motivation taking the following aspects into account:\n• Motivation for studying the Master's programme in \"Electrical Engineering\"\n• Reasons for choosing to study in Augsburg and Germany\n• Description of existing competencies and new skills and abilities to be acquired during the Master's programme\nA handbook with detailed information on the application procedure and required documentation can be found at: https://www.tha.de/en/university/faculties/electrical-engineering/study-program/master-electrical-engineering/ .",
+    "detectedAt": "2026-11-29T13:24:57.671Z"
+   }
+  ],
   "10401": [
    {
     "field": "Admission requirements",
@@ -382,6 +416,38 @@
     "before": "The following tuition fees apply for applicants from: all countries 5,970 EUR",
     "after": "The following tuition fees apply for applicants from: all countries 6,300 EUR",
     "detectedAt": "2026-10-18T09:08:57.729Z"
+   }
+  ],
+  "10439": [
+   {
+    "field": "Application deadline",
+    "before": "The following is valid for applicants from: all countries For the summer semester: 1 December - 1 March The following is valid for applicants from: all countries For the winter semester: 1 June - 1 September",
+    "after": "The following is valid for applicants from: all countries For the summer semester: 1 October - 15 January The following is valid for applicants from: all countries For the winter semester: 1 April - 15 July",
+    "detectedAt": "2026-11-29T13:24:57.671Z"
+   },
+   {
+    "field": "Semester contribution",
+    "before": "The semester contribution amounts to approx. 350 EUR per semester. This gives students access to free regional public transportation. It also includes certain discounts such as for the following: university cafeterias, a local outdoor pool, city theatre and a bike rental system. Further details can be found here: https://www.thm.de/site/hochschule/zentrale-bereiche/studiensekretariat.html/",
+    "after": "The semester contribution amounts to approx. 350 EUR per semester. This gives students access to free regional public transportation. It also includes certain discounts such as for the following: university cafeterias, a local outdoor pool, city theatre and a bike rental system. Further details can be found here: https://www.thm.de/site/hochschule/zentrale-bereiche/studiensekretariat.html/ .",
+    "detectedAt": "2026-11-29T13:24:57.671Z"
+   },
+   {
+    "field": "English requirement",
+    "before": "B1 required, proof via placement test/interview",
+    "after": "B2 required, please provide an official language certificate, e.g.: • Oxford Test of English: 111 • IELTS Academic: 5.5 • Cambridge English Qualifications: B2 First",
+    "detectedAt": "2026-11-29T13:24:57.671Z"
+   },
+   {
+    "field": "German requirement",
+    "before": "A1 required, proof via placement test/interview",
+    "after": "A1 required, please provide an official language certificate, e.g.: • Goethe-Zertifikat: Goethe-Zertifikat A1 • ÖSD Zertifikat: A1 • telc Deutsch: telc Deutsch A1",
+    "detectedAt": "2026-11-29T13:24:57.671Z"
+   },
+   {
+    "field": "Admission requirements",
+    "before": "You’re eligible to apply if you hold a Bachelor’s degree (or equivalent) in Medical Physics, Physics, Biomedical Engineering, or a related technical field with a strong focus on physics and medical applications.\nIdeally, your degree should comprise 210 credit points (CP) , which allows for a direct and seamless start into the Master’s programme.\nIf your degree comprises at least 180 CP, you can still join the programme. In this case, you’ll complete up to 30 additional credit points through integrated modules, which can be taken in parallel with your Master's studies , ensuring you reach the required 300 CP by graduation.\nIf specific subject areas are missing from your background, we’ll guide you through supplementary modules to help you build the necessary foundations, so you’re fully prepared for academic and clinical success.",
+    "after": "You’re eligible to apply if you hold a Bachelor’s degree (or equivalent) in Medical Physics, Physics, Biomedical Engineering, or a related technical field with a strong focus on physics and biomedical applications.\nA final Bachelor's grade of 2.7 or better in the German grading system is required.\nIdeally, your degree should comprise 210 credit points (CP) , which allows for a direct and seamless start into the Master’s programme.\nIf your degree comprises at least 180 CP, you can still join the programme. In this case, you’ll complete up to 30 additional credit points through integrated modules, which can be taken in parallel with your Master's studies , ensuring you reach the required 300 CP by graduation.\nIf specific subject areas are missing from your background, we’ll guide you through supplementary modules to help you build the necessary foundations, so you’re fully prepared for academic and clinical success.",
+    "detectedAt": "2026-11-29T13:24:57.671Z"
    }
   ],
   "10442": [
@@ -446,6 +512,14 @@
     "detectedAt": "2026-11-22T13:01:25.953Z"
    }
   ],
+  "11089": [
+   {
+    "field": "Application deadline",
+    "before": "The following is valid for applicants from: all countries For the summer semester: 15 September 2026 - 15 December 2026",
+    "after": "The following is valid for applicants from: non-EU countries For the summer semester: 15 September 2026 - 15 December 2026 The following is valid for applicants from: EU countries For the summer semester: 15 September 2026 - 15 February 2027",
+    "detectedAt": "2026-11-29T13:24:57.671Z"
+   }
+  ],
   "11152": [
    {
     "field": "Listing",
@@ -460,6 +534,26 @@
     "before": "The following is valid for applicants from: all countries For the summer semester: 1 November - 30 November",
     "after": "The following is valid for applicants from: all countries For the summer semester: 1 November - 31 January",
     "detectedAt": "2026-11-15T12:25:52.437Z"
+   }
+  ],
+  "11256": [
+   {
+    "field": "Application deadline",
+    "before": "The following is valid for applicants from: all countries For the summer semester: 1 November 2026 - 30 November 2026 The following is valid for applicants from: all countries For the winter semester: 1 April - 30 April",
+    "after": "The following is valid for applicants from: all countries For the winter semester: 1 March - 15 July The following is valid for applicants from: all countries For the summer semester: 1 September - 15 January",
+    "detectedAt": "2026-11-29T13:24:57.671Z"
+   },
+   {
+    "field": "English requirement",
+    "before": "C1 required, proof via placement test/interview",
+    "after": "C1 required, please provide an official language certificate, e.g.: • TOEFL iBT Home Edition (since 2026): 5 • Reading: 5 • Listening: 5 • Speaking: 5 • Writing: 5 • TOEFL iBT (since 2026): 5 • Reading: 5 • Listening: 5 • Speaking: 5 • Writing: 5 • IELTS Academic: 7",
+    "detectedAt": "2026-11-29T13:24:57.671Z"
+   },
+   {
+    "field": "Admission requirements",
+    "before": "Admission is restricted to students who have completed a three-year professional Bachelor’s programme in architecture or an equivalent qualification.",
+    "after": "English-taught track – planned for winter semester 2027/28\nThe University of Kassel is planning to introduce an English-taught track within its existing Master's programme in Architecture (MSc) for the winter semester 2027/28.\nThe required changes to the examination regulations have not yet been formally approved. The launch of the English-taught track and its admission requirements, including language requirements, are therefore subject to approval and official publication of the amended regulations.\nApplications for the English-taught track are not yet possible. The current admission requirements, including proof of German language proficiency, continue to apply.\nFurther information: https://www.uni-kassel.de/uni/en/study/architecture-master.html",
+    "detectedAt": "2026-11-29T13:24:57.671Z"
    }
   ],
   "11274": [
