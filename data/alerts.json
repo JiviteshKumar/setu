@@ -160,7 +160,6 @@
    "kind": "detected",
    "quotes": {
     "added": [
-     "Integrated & Dual-Degree Programs: Applicants completing integrated Bachelor-Master or dual-degree programs must take the dMAT if any component or major field of their program falls within one of the affected disciplines listed above.",
      "Major Field Rule: For all other degree types (standard, combined, integrated, or non-standard), the dMAT is mandatory if your program’s core discipline or major field of study falls within Engineering, Commerce, Economics, Business, Management, or Tourism, Travel & Hospitality .",
      "Boundary Areas: If your degree falls into a boundary area, taking the dMAT is strongly advised to ensure your APS application can be processed without delay.",
      "Refinement of affected fields of study: explicit inclusion of Tourism, Travel, and Hospitality as a distinct category; clarification for Engineering degrees across all nomenclatures (e.g., BS Research or B.Voc in Engineering tracks); clarification of dMAT requirements for integrated Bachelor-Master and dual-degree pro…"
@@ -236,6 +235,29 @@
    "quotes": {
     "added": [
      "Addition of dMAT exemption for applicants who have passed both the JEE Main and JEE Advanced examinations; alignment of the discipline list and explanatory paragraph under FAQ A with the upper Who is affected? section."
+    ],
+    "removed": []
+   }
+  },
+  {
+   "id": "auto-baJobs-2026-11-30",
+   "publishedAt": "2026-12-01T21:44:18.419Z",
+   "title": "Changed: Federal Employment Agency (Bundesagentur für Arbeit) – Jobsuche",
+   "summary": "The official page changed (noticed on 30 Nov 2026 and still the same a day later). The changed lines are quoted below word for word; open the page for the full context.",
+   "severity": "info",
+   "audience": [
+    "planning"
+   ],
+   "sources": [
+    {
+     "name": "Federal Employment Agency (Bundesagentur für Arbeit) – Jobsuche",
+     "url": "https://www.arbeitsagentur.de/jobsuche/"
+    }
+   ],
+   "kind": "detected",
+   "quotes": {
+    "added": [
+     "Wir begleiten Sie: Berufliche Ziele setzen, Stellen finden, Bewerbungsunterlagen erstellen und im Vorstellungsgespräch überzeugen."
     ],
     "removed": []
    }

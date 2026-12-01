@@ -1,6 +1,6 @@
 dMAT – Academic Evaluation Center
 Digital Master Test (dMAT) for selected Master’s applicants in India
-Published on: 29 June 2026 · Last updated: 26 November 2026
+Published on: 29 June 2026 · Last updated: 01 December 2026
 APS India would like to inform applicants about the upcoming introduction of the Digital Master Test (dMAT) as an additional element in the APS documentation for selected groups of Master’s applicants in India.
 The dMAT is a standardized academic aptitude test for Master’s applicants. It is being introduced step by step as an additional element in the APS documentation for selected applicant groups. This allows APS India and g.a.s.t. to implement the new procedure in a structured manner.
 Confirmed dMAT Test Dates for 2027
@@ -9,15 +9,16 @@ Registration is now open. Candidates are required to select their preferred test
 The dMAT is administered by g.a.s.t. APS India remains responsible for APS document verification.
 The dMAT requirement applies to Indian Master’s applicants whose undergraduate degree falls under any of the following disciplines:
 Engineering / Technology:
-All degrees titled B.Tech or B.Eng regardless of specialization.
-All other undergraduate degrees in Engineering regardless of degree nomenclature (e.g., BS Research, B.Voc, or B.Sc. in Engineering tracks).
+All undergraduate degrees awarded with the official title B.Tech or B.Eng , regardless of the specific programme or major subject name.
+All other undergraduate degrees (e.g., BS Research, B.Voc, or B.Sc.) only if the official degree, programme or major subject name is explicitly designated as an Engineering field.
 Commerce & Economics: All undergraduate degrees in Commerce, Accounting, Finance, or Economics.
 Business & Management: All undergraduate degrees in Business Administration or Management Studies.
 Tourism, Travel & Hospitality: All undergraduate degrees in Tourism, Travel, Hotel, and Hospitality Management.
-Integrated & Dual-Degree Programs: Applicants completing integrated Bachelor-Master or dual-degree programs must take the dMAT if any component or major field of their program falls within one of the affected disciplines listed above.
+Integrated & Dual-Degree Programs: Applicants completing integrated Bachelor-Master or dual-degree programs are subject to the dMAT requirement only if a bachelor-component of their program falls within one of the affected categories listed above.
 For applicants in these fields, the dMAT is a required part of the APS documentation for applications relating to intakes from the summer semester 2027 onwards, unless a transitional exemption applies.
 Applicants who have already completed the APS procedure and have received their APS certificate are not required to take the dMAT for that completed APS procedure.
 Applicants who completed their APS online registration on or after 29 June 2026 and shipped their APS application documents on or after 29 June 2026 are required to submit a dMAT certificate, provided that their previous degree falls within one of the affected fields and their application relates to the Summer Semester 2027 Master intake or a later Master intake. They may submit their APS application documents before the dMAT certificate is available. APS India can only issue the APS certificate after the required dMAT certificate has been submitted and the dMAT result has been checked against the information provided by g.a.s.t.
+Applicable Rules and Updates The dMAT requirements, the list of affected degree fields and applicable exemptions are subject to periodic review and adjustment. In all cases, the rules and conditions in force at the time of the applicant’s APS online registration apply. Applicants cannot rely on earlier individual replies or outdated versions of published guidance if the rules are updated before their APS online registration is completed.
 APS India is not responsible for the administration of the dMAT. This task is assigned to the Society for Academic Study Preparation and Test Development – Gesellschaft für Akademische Studienvorbereitung und Testentwicklung e.V. (g.a.s.t.).
 Applicants who take the dMAT will receive a separate dMAT certificate issued by g.a.s.t. This certificate will form part of the applicant’s APS documentation, and the dMAT result will be reflected on the APS certificate.
 The dMAT is an additional element in the APS documentation. It does not replace APS document verification. APS India will continue to verify the authenticity and formal plausibility of academic documents in accordance with the existing APS procedure.
@@ -31,7 +32,6 @@ Further operational details will be published on the dMAT website:
 https://www.d-mat.de/en/dmat-in-india/
 FAQ – dMAT for Master’s applicants in India
 Who has to take the dMAT?
-All degrees titled B.Tech or B.Eng (regardless of specialization).
 Which applicants are not affected?
 The following applicants are not required to take the dMAT under the current procedure:
 students applying for Bachelor’s programs in Germany
@@ -62,6 +62,8 @@ This applies even if the APS verification is still ongoing and no APS certificat
 Applicants should be able to provide proof of shipment if requested.
 I have already received my APS certificate. Do I still need to take the dMAT?
 No. Applicants who have already completed the APS procedure and have received their APS certificate are not required to take the dMAT for that completed APS procedure.
+Which rules apply if I contacted APS India earlier or if requirements are updated?
+Your application is governed by the rules and conditions in effect on the date you complete your APS online registration. Information provided in earlier individual inquiries or previous versions of this guidance reflects only the regulations valid at that time and does not remain valid if requirements are updated prior to your online registration.
 I am applying through an exchange program, double-degree program or university partnership program. Do I have to take the dMAT?
 Applicants participating in officially confirmed exchange programs, double-degree programs or university partnership programs are exempt from the dMAT requirement.
 Please submit the relevant confirmation from your home institution, the German partner institution or the program coordinator, including your group number, together with your APS documentation.
@@ -145,6 +147,7 @@ Whom should I contact for APS-related questions?
 For questions regarding the APS procedure, document verification, affected applicant groups, exemptions and APS documentation, please contact APS India:
 Whom should I contact for dMAT-related questions?
 For questions regarding dMAT registration, payment, test center booking, test format, technical requirements, test day procedures and result download, please contact g.a.s.t.:
+Clarification of dMAT applicability for Engineering degrees (distinguishing between B.Tech/B.Eng titles and other degree titles with an explicit Engineering designation); specification that only the bachelor-component is decisive for integrated Bachelor-Master and dual-degree programmes; clarification that the rules and conditions in force at the time of APS online registration apply.
 Addition of dMAT exemption for applicants who have passed both the JEE Main and JEE Advanced examinations; alignment of the discipline list and explanatory paragraph under FAQ A with the upper Who is affected? section.
 Refinement of affected fields of study: explicit inclusion of Tourism, Travel, and Hospitality as a distinct category; clarification for Engineering degrees across all nomenclatures (e.g., BS Research or B.Voc in Engineering tracks); clarification of dMAT requirements for integrated Bachelor-Master and dual-degree programs.
 Announcement of confirmed test dates (16 January 2027 and 13 March 2027); opening of online registration via the g.a.s.t. portal; publication of the updated list of affected fields of study (including all B.Tech / B.Eng degrees, Commerce/Economics, Business/Management); inclusion of explicit guidance regarding program-level UGC recognition requirements.

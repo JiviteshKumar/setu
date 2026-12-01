@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-11-30T14:09:23.518Z",
+ "checkedAt": "2026-12-01T21:44:18.581Z",
  "facts": 21,
  "sources": 30,
  "skipped": [
@@ -25,35 +25,44 @@
   {
    "source": "https://www.gesetze-im-internet.de/vwgo/__58.html",
    "problem": "source unreachable: fetch failed (UND_ERR_CONNECT_TIMEOUT)"
+  },
+  {
+   "fact": "dmat-who",
+   "source": "https://aps-india.de/dmat/",
+   "problem": "anchor \"B\\.Tech or B\\.Eng regardless of specialization\" no longer found — the official page changed"
   }
  ],
  "status": {
   "dmat-who": {
-   "lastOk": "2026-11-30T14:09:23.518Z"
+   "lastOk": "2026-11-30T14:09:23.518Z",
+   "brokenSince": "2026-12-01T21:44:18.581Z",
+   "missing": [
+    "B\\.Tech or B\\.Eng regardless of specialization"
+   ]
   },
   "dmat-format": {
-   "lastOk": "2026-11-30T14:09:23.518Z"
+   "lastOk": "2026-12-01T21:44:18.581Z"
   },
   "dmat-score": {
-   "lastOk": "2026-11-30T14:09:23.518Z"
+   "lastOk": "2026-12-01T21:44:18.581Z"
   },
   "dmat-fee-dates": {
-   "lastOk": "2026-11-30T14:09:23.518Z"
+   "lastOk": "2026-12-01T21:44:18.581Z"
   },
   "blocked-account": {
-   "lastOk": "2026-11-30T14:09:23.518Z"
+   "lastOk": "2026-12-01T21:44:18.581Z"
   },
   "visa-portal-aps": {
-   "lastOk": "2026-11-30T14:09:23.518Z"
+   "lastOk": "2026-12-01T21:44:18.581Z"
   },
   "remonstration": {
-   "lastOk": "2026-11-30T14:09:23.518Z"
+   "lastOk": "2026-12-01T21:44:18.581Z"
   },
   "work-limit": {
-   "lastOk": "2026-11-30T14:09:23.518Z"
+   "lastOk": "2026-12-01T21:44:18.581Z"
   },
   "job-search-after": {
-   "lastOk": "2026-11-30T14:09:23.518Z"
+   "lastOk": "2026-12-01T21:44:18.581Z"
   },
   "anmeldung": {
    "lastOk": "2026-11-26T12:56:26.840Z"
@@ -62,39 +71,39 @@
    "lastOk": "2026-11-26T12:56:26.840Z"
   },
   "bw-fees": {
-   "lastOk": "2026-11-30T14:09:23.518Z"
+   "lastOk": "2026-12-01T21:44:18.581Z"
   },
   "tum-fees": {
-   "lastOk": "2026-11-30T14:09:23.518Z"
+   "lastOk": "2026-12-01T21:44:18.581Z"
   },
   "aps-process": {
-   "lastOk": "2026-11-30T14:09:23.518Z"
+   "lastOk": "2026-12-01T21:44:18.581Z"
   },
   "deutschlandstipendium": {
-   "lastOk": "2026-11-30T14:09:23.518Z"
+   "lastOk": "2026-12-01T21:44:18.581Z"
   },
   "daad-scholarships": {
-   "lastOk": "2026-11-30T14:09:23.518Z"
+   "lastOk": "2026-12-01T21:44:18.581Z"
   },
   "blue-card": {
-   "lastOk": "2026-11-30T14:09:23.518Z"
+   "lastOk": "2026-12-01T21:44:18.581Z"
   },
   "final-fail": {
-   "lastOk": "2026-11-30T14:09:23.518Z"
+   "lastOk": "2026-12-01T21:44:18.581Z"
   },
   "dw-german": {
-   "lastOk": "2026-11-30T14:09:23.518Z"
+   "lastOk": "2026-12-01T21:44:18.581Z"
   },
   "objection-deadline": {
    "lastOk": "2026-11-26T12:56:26.840Z"
   },
   "rundfunk-fee": {
-   "lastOk": "2026-11-30T14:09:23.518Z"
+   "lastOk": "2026-12-01T21:44:18.581Z"
   }
  },
  "live": {
   "dmat-who": {
-   "at": "2026-11-30T14:09:23.518Z",
+   "at": "2026-12-01T21:44:18.581Z",
    "sections": [
     {
      "source": "apsDmat",
@@ -102,21 +111,22 @@
       "Who is affected?",
       "The dMAT requirement applies to Indian Master’s applicants whose undergraduate degree falls under any of the following disciplines:",
       "• Engineering / Technology:",
-      "• All degrees titled B.Tech or B.Eng regardless of specialization.",
-      "• All other undergraduate degrees in Engineering regardless of degree nomenclature (e.g., BS Research, B.Voc, or B.Sc. in Engineering tracks).",
+      "• All undergraduate degrees awarded with the official title B.Tech or B.Eng , regardless of the specific programme or major subject name.",
+      "• All other undergraduate degrees (e.g., BS Research, B.Voc, or B.Sc.) only if the official degree, programme or major subject name is explicitly designated as an Engineering field.",
       "• Commerce & Economics: All undergraduate degrees in Commerce, Accounting, Finance, or Economics.",
       "• Business & Management: All undergraduate degrees in Business Administration or Management Studies.",
       "• Tourism, Travel & Hospitality: All undergraduate degrees in Tourism, Travel, Hotel, and Hospitality Management.",
-      "• Integrated & Dual-Degree Programs: Applicants completing integrated Bachelor-Master or dual-degree programs must take the dMAT if any component or major field of their program falls within one of the affected disciplines listed above.",
+      "• Integrated & Dual-Degree Programs: Applicants completing integrated Bachelor-Master or dual-degree programs are subject to the dMAT requirement only if a bachelor-component of their program falls within one of the affected categories listed above.",
       "For applicants in these fields, the dMAT is a required part of the APS documentation for applications relating to intakes from the summer semester 2027 onwards, unless a transitional exemption applies.",
       "Applicants who have already completed the APS procedure and have received their APS certificate are not required to take the dMAT for that completed APS procedure.",
-      "Applicants who completed their APS online registration on or after 29 June 2026 and shipped their APS application documents on or after 29 June 2026 are required to submit a dMAT certificate, provided that their previous degree falls within one of the affected fields and their application relates to the Summer Semester 2027 Master intake or a later Master intake. They may submit their APS applica…"
+      "Applicants who completed their APS online registration on or after 29 June 2026 and shipped their APS application documents on or after 29 June 2026 are required to submit a dMAT certificate, provided that their previous degree falls within one of the affected fields and their application relates to the Summer Semester 2027 Master intake or a later Master intake. They may submit their APS applica…",
+      "Applicable Rules and Updates The dMAT requirements, the list of affected degree fields and applicable exemptions are subject to periodic review and adjustment. In all cases, the rules and conditions in force at the time of the applicant’s APS online registration apply. Applicants cannot rely on earlier individual replies or outdated versions of published guidance if the rules are updated before t…"
      ]
     }
    ]
   },
   "dmat-format": {
-   "at": "2026-11-30T14:09:23.518Z",
+   "at": "2026-12-01T21:44:18.581Z",
    "sections": [
     {
      "source": "dmatSite",
@@ -130,7 +140,7 @@
    ]
   },
   "dmat-score": {
-   "at": "2026-11-30T14:09:23.518Z",
+   "at": "2026-12-01T21:44:18.581Z",
    "sections": [
     {
      "source": "apsDmat",
@@ -144,7 +154,7 @@
    ]
   },
   "dmat-fee-dates": {
-   "at": "2026-11-30T14:09:23.518Z",
+   "at": "2026-12-01T21:44:18.581Z",
    "sections": [
     {
      "source": "dmatSite",

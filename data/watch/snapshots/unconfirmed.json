@@ -1,4 +1,26 @@
 {
+ "apsDmat": {
+  "key": "apsDmat",
+  "sourceName": "APS India – dMAT for selected Master's applicants",
+  "url": "https://aps-india.de/dmat/",
+  "added": [
+   "Integrated & Dual-Degree Programs: Applicants completing integrated Bachelor-Master or dual-degree programs are subject to the dMAT requirement only if a bachelor-component of their program falls within one of the affected categories listed above.",
+   "Applicable Rules and Updates The dMAT requirements, the list of affected degree fields and applicable exemptions are subject to periodic review and adjustment. In all cases, the rules and conditions in force at the time of the applicant’s APS online registration apply. Applicants cannot rely on earlier individual replies or outdated versions of published guidance if the rules are updated before their APS online registration is completed.",
+   "Which rules apply if I contacted APS India earlier or if requirements are updated?",
+   "Your application is governed by the rules and conditions in effect on the date you complete your APS online registration. Information provided in earlier individual inquiries or previous versions of this guidance reflects only the regulations valid at that time and does not remain valid if requirements are updated prior to your online registration.",
+   "Clarification of dMAT applicability for Engineering degrees (distinguishing between B.Tech/B.Eng titles and other degree titles with an explicit Engineering designation); specification that only the bachelor-component is decisive for integrated Bachelor-Master and dual-degree programmes; clarification that the rules and conditions in force at the time of APS online registration apply."
+  ],
+  "removed": [
+   "Integrated & Dual-Degree Programs: Applicants completing integrated Bachelor-Master or dual-degree programs must take the dMAT if any component or major field of their program falls within one of the affected disciplines listed above."
+  ],
+  "brokenFacts": [
+   {
+    "id": "dmat-who",
+    "title": "dMAT: who needs it"
+   }
+  ],
+  "firstSeen": "2026-12-01T21:44:18.419Z"
+ },
  "tumFees": {
   "key": "tumFees",
   "sourceName": "TUM – tuition fees for students from non-EU countries",
@@ -6,26 +28,15 @@
   "added": [],
   "removed": [],
   "brokenFacts": [],
-  "firstSeen": "2026-11-30T14:09:23.281Z"
- },
- "ecb": {
-  "key": "ecb",
-  "sourceName": "European Central Bank – euro reference rates",
-  "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
-  "added": [],
-  "removed": [],
-  "brokenFacts": [],
-  "firstSeen": "2026-11-30T14:09:23.281Z"
+  "firstSeen": "2026-12-01T21:44:18.419Z"
  },
  "baJobs": {
   "key": "baJobs",
   "sourceName": "Federal Employment Agency (Bundesagentur für Arbeit) – Jobsuche",
   "url": "https://www.arbeitsagentur.de/jobsuche/",
-  "added": [
-   "Wir begleiten Sie: Berufliche Ziele setzen, Stellen finden, Bewerbungsunterlagen erstellen und im Vorstellungsgespräch überzeugen."
-  ],
+  "added": [],
   "removed": [],
   "brokenFacts": [],
-  "firstSeen": "2026-11-30T14:09:23.281Z"
+  "firstSeen": "2026-12-01T21:44:18.419Z"
  }
 }
