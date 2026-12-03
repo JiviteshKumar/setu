@@ -261,6 +261,38 @@
     ],
     "removed": []
    }
+  },
+  {
+   "id": "auto-apsDmat-2026-12-01",
+   "publishedAt": "2026-12-03T02:46:57.688Z",
+   "title": "Changed: APS India – dMAT for selected Master's applicants",
+   "summary": "The official page changed (noticed on 1 Dec 2026), and it no longer contains wording that Setu's fact \"dMAT: who needs it\" relies on. Treat that fact as unconfirmed until it is updated, and read the official page.",
+   "severity": "important",
+   "audience": [
+    "planning"
+   ],
+   "sources": [
+    {
+     "name": "APS India – dMAT for selected Master's applicants",
+     "url": "https://aps-india.de/dmat/"
+    }
+   ],
+   "kind": "detected",
+   "quotes": {
+    "added": [
+     "Integrated & Dual-Degree Programs: Applicants completing integrated Bachelor-Master or dual-degree programs are subject to the dMAT requirement only if a bachelor-component of their program falls within one of the affected categories listed above.",
+     "Applicable Rules and Updates The dMAT requirements, the list of affected degree fields and applicable exemptions are subject to periodic review and adjustment. In all cases, the rules and conditions in force at the time of the applicant’s APS online registration apply. Applicants cannot rely on earlier individual repl…",
+     "Which rules apply if I contacted APS India earlier or if requirements are updated?",
+     "Your application is governed by the rules and conditions in effect on the date you complete your APS online registration. Information provided in earlier individual inquiries or previous versions of this guidance reflects only the regulations valid at that time and does not remain valid if requirements are updated pri…",
+     "Clarification of dMAT applicability for Engineering degrees (distinguishing between B.Tech/B.Eng titles and other degree titles with an explicit Engineering designation); specification that only the bachelor-component is decisive for integrated Bachelor-Master and dual-degree programmes; clarification that the rules a…"
+    ],
+    "removed": [
+     "Integrated & Dual-Degree Programs: Applicants completing integrated Bachelor-Master or dual-degree programs must take the dMAT if any component or major field of their program falls within one of the affected disciplines listed above."
+    ]
+   },
+   "facts": [
+    "dmat-who"
+   ]
   }
  ]
 }
