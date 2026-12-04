@@ -6,6 +6,17 @@
   "added": [],
   "removed": [],
   "brokenFacts": [],
-  "firstSeen": "2026-12-03T02:46:57.688Z"
+  "firstSeen": "2026-12-04T04:42:34.077Z"
+ },
+ "enbBremen": {
+  "key": "enbBremen",
+  "sourceName": "University of Bremen – definitively failed (endgültig nicht bestanden)",
+  "url": "https://www.uni-bremen.de/studium/starten-studieren/pruefungen/endgueltig-nicht-bestanden",
+  "added": [],
+  "removed": [
+   "Fragen zur Studienplatzbewerbung"
+  ],
+  "brokenFacts": [],
+  "firstSeen": "2026-12-04T04:42:34.077Z"
  }
 }
