@@ -293,6 +293,29 @@
    "facts": [
     "dmat-who"
    ]
+  },
+  {
+   "id": "auto-enbBremen-2026-12-04",
+   "publishedAt": "2026-12-05T12:24:18.773Z",
+   "title": "Changed: University of Bremen – definitively failed (endgültig nicht bestanden)",
+   "summary": "The official page changed (noticed on 4 Dec 2026 and still the same a day later). The changed lines are quoted below word for word; open the page for the full context.",
+   "severity": "info",
+   "audience": [
+    "in-germany"
+   ],
+   "sources": [
+    {
+     "name": "University of Bremen – definitively failed (endgültig nicht bestanden)",
+     "url": "https://www.uni-bremen.de/studium/starten-studieren/pruefungen/endgueltig-nicht-bestanden"
+    }
+   ],
+   "kind": "detected",
+   "quotes": {
+    "added": [],
+    "removed": [
+     "Fragen zur Studienplatzbewerbung"
+    ]
+   }
   }
  ]
 }
