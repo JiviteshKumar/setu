@@ -170,6 +170,14 @@
     "detectedAt": "2026-11-01T11:50:59.137Z"
    }
   ],
+  "4597": [
+   {
+    "field": "English requirement",
+    "before": "B2 required, please provide an official language certificate, e.g.: • TOEFL iBT (before 2026): 75 • Reading: 18 • Listening: 17 • Speaking: 20 • Writing: 17 • IELTS Academic: 5.5",
+    "after": "B2 required, please provide an official language certificate, e.g.: • TOEFL iBT (before 2026): 75 • Reading: 18 • Listening: 17 • Speaking: 20 • Writing: 17 • IELTS Academic: 6.5",
+    "detectedAt": "2026-12-06T13:23:43.079Z"
+   }
+  ],
   "4671": [
    {
     "field": "How to apply",
@@ -304,6 +312,18 @@
     "before": "B2 required, please provide an official language certificate, e.g.: • TOEFL iBT Home Edition (before 2026): 83 • Reading: 18 • Listening: 17 • Speaking: 20 • Writing: 17 • UNIcert® English: UNIcert® II • IELTS Academic: 6",
     "after": "B2 required, please provide an official language certificate, e.g.: • TOEFL iBT Home Edition (before 2026): 83 • UNIcert® English: UNIcert® II • IELTS Academic: 6",
     "detectedAt": "2026-10-18T09:08:57.729Z"
+   },
+   {
+    "field": "Tuition fee",
+    "before": "None",
+    "after": "The following tuition fees apply for applicants from: non-EU countries 1,000 EUR",
+    "detectedAt": "2026-12-06T13:23:43.079Z"
+   },
+   {
+    "field": "Semester contribution",
+    "before": "182.10 EUR, including a semester ticket with which you can get around in Würzburg for free using the trams and buses",
+    "after": "187.80 EUR, including a semester ticket with which you can get around in Würzburg for free using the trams and buses",
+    "detectedAt": "2026-12-06T13:23:43.079Z"
    }
   ],
   "8603": [
@@ -312,6 +332,18 @@
     "before": "B2 required, please provide an official language certificate, e.g.: • UNIcert® English: UNIcert® II • TOEFL iBT Home Edition (before 2026): 83 • Reading: 18 • Listening: 17 • Speaking: 20 • Writing: 17 • IELTS Academic: 6",
     "after": "B2 required, please provide an official language certificate, e.g.: • UNIcert® English: UNIcert® II • TOEFL iBT Home Edition (before 2026): 83 • IELTS Academic: 6",
     "detectedAt": "2026-10-18T09:08:57.729Z"
+   },
+   {
+    "field": "Tuition fee",
+    "before": "None",
+    "after": "The following tuition fees apply for applicants from: non-EU countries 1,000 EUR",
+    "detectedAt": "2026-12-06T13:23:43.079Z"
+   },
+   {
+    "field": "Semester contribution",
+    "before": "182.10 EUR including a semester ticket for free public transport in the city of Würzburg",
+    "after": "187.80 EUR including a semester ticket for free public transport in the city of Würzburg",
+    "detectedAt": "2026-12-06T13:23:43.079Z"
    }
   ],
   "8604": [
@@ -320,6 +352,18 @@
     "before": "B2 required, please provide an official language certificate, e.g.: • UNIcert® English: UNIcert® II • TOEFL iBT Home Edition (before 2026): 83 • Reading: 18 • Listening: 17 • Speaking: 20 • Writing: 17 • IELTS Academic: 6",
     "after": "B2 required, please provide an official language certificate, e.g.: • UNIcert® English: UNIcert® II • TOEFL iBT Home Edition (before 2026): 83 • IELTS Academic: 6",
     "detectedAt": "2026-10-18T09:08:57.729Z"
+   },
+   {
+    "field": "Tuition fee",
+    "before": "None",
+    "after": "The following tuition fees apply for applicants from: non-EU countries 1,000 EUR",
+    "detectedAt": "2026-12-06T13:23:43.079Z"
+   },
+   {
+    "field": "Semester contribution",
+    "before": "117.70 EUR including a semester ticket for free public transport in the city of Schweinfurt",
+    "after": "120.10 EUR including a semester ticket for free public transport in the city of Schweinfurt",
+    "detectedAt": "2026-12-06T13:23:43.079Z"
    }
   ],
   "8605": [
@@ -328,6 +372,18 @@
     "before": "B2 required, please provide an official language certificate, e.g.: • UNIcert® English: UNIcert® II • TOEFL iBT Home Edition (before 2026): 83 • Reading: 18 • Listening: 17 • Speaking: 20 • Writing: 17 • IELTS Academic: 6",
     "after": "B2 required, please provide an official language certificate, e.g.: • UNIcert® English: UNIcert® II • TOEFL iBT Home Edition (before 2026): 83 • IELTS Academic: 6",
     "detectedAt": "2026-10-18T09:08:57.729Z"
+   },
+   {
+    "field": "Tuition fee",
+    "before": "None",
+    "after": "The following tuition fees apply for applicants from: non-EU countries 1,000 EUR",
+    "detectedAt": "2026-12-06T13:23:43.079Z"
+   },
+   {
+    "field": "Semester contribution",
+    "before": "182.10 EUR including a semester ticket for free public transport in the city of Würzburg",
+    "after": "187.80 EUR including a semester ticket for free public transport in the city of Würzburg",
+    "detectedAt": "2026-12-06T13:23:43.079Z"
    }
   ],
   "8996": [
@@ -362,6 +418,14 @@
     "detectedAt": "2026-11-01T11:50:59.137Z"
    }
   ],
+  "9878": [
+   {
+    "field": "Application deadline",
+    "before": "The following is valid for applicants from: all countries For the winter semester: 1 October - 15 May",
+    "after": "The following is valid for applicants from: all countries For the winter semester: 1 October to 15 May Early-bird discount until 12 January",
+    "detectedAt": "2026-12-06T13:23:43.079Z"
+   }
+  ],
   "9921": [
    {
     "field": "English requirement",
@@ -374,6 +438,14 @@
     "before": "The Mobile Robotics study programme addresses highly motivated students with an excellent Bachelor’s degree in computer science, geodesy, or related subjects such as electrical engineering, applied mathematics, or similar. Students are expected to have a background in mathematics, programming (e.g. Python), and basic engineering skills.\nIn detail applicants must fulfil the following requirements according to § 5 of the Examination Regulations of the Master's Programme Mobile Robotics.\nThe university degree must have been completed with a grade of at least 2.5 (minimum grade is subject to change). The grade is calculated using the modified Bavarian formula during the application process.\nIn detail, students must submit proof of the following:\n• a total of at least 18 credits from mathematics\n• a total of at least 6 credits from programming\n• Additional achievements from at least one of the subject areas\n• mathematics\n• programming\n• engineering sciences\n• physics\n• computer science or\n• geodesy\nStudents must achieve in total at least 26 credits from the areas 3.1 - 3.6.\n• An academic thesis worth at least 10 credits .\nBefore you apply, please check the requirements carefully.",
     "after": "The programme addresses highly motivated students with an excellent Bachelor’s degree in computer science, geodesy, or related subjects such as electrical engineering, applied mathematics, or similar. Students are expected to have a background in mathematics, programming (e.g. Python), and basic engineering skills.\nWe expect a minimum average BSc grade of 2.0 (German University grading system). The grade is calculated using the modified Bavarian formula during the application process.\nIn detail, students must submit proof of the following:\n• a total of at least 24 credits from mathematics\n• a total of at least 6 credits from programming\n• Additional achievements from at least one of the subject areas\n• mathematics\n• programming\n• engineering sciences\n• physics\n• computer science or\n• geodesy\nStudents must achieve in total at least 26 credits from the areas 3.1 - 3.6.\n• An academic thesis worth at least 10 credits .\nBefore you apply, please check the requirements carefully.\nGRE Test\nStudents with a European Bachelor's degree are not required to submit a GRE test. All other students are requested to submit a GRE test. Minimum recommended GRE test scores are:\n• Quantitative Reasoning: 160 points\n• Verbal Reasoning: 145 points\n• Analytical Writing: 3 points\nFurther Requirements\nStudents with BSc degrees from non-European countries that administer nationwide university entrance exams (such as the JEE in India or the Gaokao in China) are asked to submit their results as part of their application. In particular, this means:\n• India : Students must submit their Joint Entrance Examination Advanced (JEE Advanced) results, including the All India Rank (AIR), with their application.\n• China : Students must submit their Gaokao results with their application.\n• Pakistan : Students are asked to submit their ECAT (Engineering College Admission Test) or their university-specific entry test results.",
     "detectedAt": "2026-11-01T11:50:59.137Z"
+   }
+  ],
+  "10330": [
+   {
+    "field": "Tuition fee",
+    "before": "The following tuition fees apply for applicants from: all countries 6,450 EUR",
+    "after": "The following tuition fees apply for applicants from: all countries 7,500 EUR",
+    "detectedAt": "2026-12-06T13:23:43.079Z"
    }
   ],
   "10345": [
@@ -510,6 +582,26 @@
     "before": "Listed in the DAAD database",
     "after": "No longer listed — check the university website",
     "detectedAt": "2026-11-22T13:01:25.953Z"
+   }
+  ],
+  "11069": [
+   {
+    "field": "Application deadline",
+    "before": "The following is valid for applicants from: all countries For the winter semester: 1 October - 15 May",
+    "after": "The following is valid for applicants from: all countries For the winter semester: 1 October to 15 May Early-bird discount until 12 January",
+    "detectedAt": "2026-12-06T13:23:43.079Z"
+   },
+   {
+    "field": "Semester contribution",
+    "before": "Students have to pay a social contribution fee of approx. 380 EUR per semester, including a semester ticket covering public transport in Germany ( https://studium.ruhr-uni-bochum.de/en/re-registration-and-social-contribution ).",
+    "after": "Students have to pay a social contribution fee of approx. 340 EUR per semester, including a semester ticket covering public transport in Germany Re-registration and semester contribution - TU Dortmund",
+    "detectedAt": "2026-12-06T13:23:43.079Z"
+   },
+   {
+    "field": "Admission requirements",
+    "before": "Students can only be admitted to the Master’s degree programme \"MSc Sustainability Energy and Hydrogen Infrastructure\" if they have fulfilled the following:\n• They must have completed a Bachelor’s degree, a state examination programme, or an equivalent qualification in one of the following fields: preferably engineering sciences (spatial planning, process engineering, mechanical engineering, electrical engineering), natural sciences (geography, physics, chemistry), or economics (specialising in energy management). The examination board decides on equivalence of related subjects.\n• They must have specialised knowledge in the fields of spatial and infrastructure planning, energy technology, energy economics.\n• They should demonstrate English language proficiency at B2 level. This must be proven by a recognised language certificate (see details below) or by official confirmation from the applicant’s institution that the undergraduate degree was taught in English. The examination board will decide on the equivalence of other qualifications.\n• Applicants must be able to provide evidence of at least one year of relevant professional experience. The document should be from the company for which you worked and include the period of employment (start and end dates) as well as your tasks.",
+    "after": "Students can only be admitted to the Master’s degree programme in \"MSc Sustainability Energy and Hydrogen Infrastructure\" if they have fulfilled the following:\n• They must have completed a Bachelor’s degree, a state examination programme, or an equivalent qualification in one of the following fields: preferably engineering sciences (spatial planning, process engineering, mechanical engineering, electrical engineering), natural sciences (geography, physics, chemistry), or economics (specialising in energy management). The examination board decides on equivalence of related subjects.\n• They must have specialised knowledge in the fields of spatial and infrastructure planning, energy technology, energy economics.\n• They should demonstrate English language proficiency at B2 level. This must be proven by a recognised language certificate (see details below) or by official confirmation from the applicant’s institution that the undergraduate degree was taught in English. The examination board will decide on the equivalence of other qualifications.\n• Applicants must be able to provide evidence of at least one year of relevant professional experience. The document should be from the company for which you worked and include the period of employment (start and end dates) as well as your tasks.",
+    "detectedAt": "2026-12-06T13:23:43.079Z"
    }
   ],
   "11089": [

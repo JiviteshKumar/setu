@@ -1,5 +1,5 @@
 {
- "builtAt": "2026-11-29T13:24:57.774Z",
+ "builtAt": "2026-12-06T13:23:43.184Z",
  "unmatchedOrFlagged": [
   {
    "id": 6527,
@@ -740,6 +740,12 @@
    "issue": "matched to Technische Universität München (München) via university link, but DAAD city is Singapore — branch campus?"
   },
   {
+   "id": 11302,
+   "programme": "Master of Science in Sustainable Logistics Solutions",
+   "university": "University of Duisburg-Essen",
+   "issue": "matched to Universität Duisburg-Essen (Essen) via university link, but DAAD city is Düsseldorf — branch campus?"
+  },
+  {
    "id": 4136,
    "programme": "Master of Science in Translational Medical Research",
    "university": "Heidelberg University",
@@ -1308,6 +1314,14 @@
    "id": 6937,
    "name": "Artificial Intelligence and Data Science",
    "university": "Heinrich Heine University Düsseldorf",
+   "checks": [
+    "The deadline is written as free text with conditions, so we don't convert it into a date. Read the original wording carefully and confirm on the course website."
+   ]
+  },
+  {
+   "id": 11305,
+   "name": "Artificial Intelligence and Data Science",
+   "university": "University of Kassel",
    "checks": [
     "The deadline is written as free text with conditions, so we don't convert it into a date. Read the original wording carefully and confirm on the course website."
    ]
@@ -2620,6 +2634,14 @@
    ]
   },
   {
+   "id": 11304,
+   "name": "Interdisciplinary Mathematics — Erasmus Mundus Joint Master's Programme",
+   "university": "Hamburg University of Technology",
+   "checks": [
+    "The deadline is written as free text with conditions, so we don't convert it into a date. Read the original wording carefully and confirm on the course website."
+   ]
+  },
+  {
    "id": 4137,
    "name": "International Business & Consulting - Strategic Management",
    "university": "HWR Berlin (Berlin School of Economics and Law)",
@@ -3413,19 +3435,19 @@
    ]
   },
   {
-   "id": 7775,
-   "name": "Master of Science in Aerospace Engineering",
-   "university": "Technical University of Darmstadt",
-   "checks": [
-    "The deadline is written as free text with conditions, so we don't convert it into a date. Read the original wording carefully and confirm on the course website."
-   ]
-  },
-  {
    "id": 3965,
    "name": "Master of Science in Aerospace Engineering",
    "university": "Technical University of Munich",
    "checks": [
     "This course appears to be taught in Singapore, not in Germany. Check the location on the course website."
+   ]
+  },
+  {
+   "id": 7775,
+   "name": "Master of Science in Aerospace Engineering",
+   "university": "Technical University of Darmstadt",
+   "checks": [
+    "The deadline is written as free text with conditions, so we don't convert it into a date. Read the original wording carefully and confirm on the course website."
    ]
   },
   {
@@ -3581,6 +3603,14 @@
    ]
   },
   {
+   "id": 6323,
+   "name": "Master of Science in Economics",
+   "university": "Humboldt-Universität zu Berlin",
+   "checks": [
+    "The deadline is written as free text with conditions, so we don't convert it into a date. Read the original wording carefully and confirm on the course website."
+   ]
+  },
+  {
    "id": 11111,
    "name": "Master of Science in Economics",
    "university": "Leipzig University",
@@ -3592,14 +3622,6 @@
    "id": 4275,
    "name": "Master of Science in Economics",
    "university": "Kiel University",
-   "checks": [
-    "The deadline is written as free text with conditions, so we don't convert it into a date. Read the original wording carefully and confirm on the course website."
-   ]
-  },
-  {
-   "id": 6323,
-   "name": "Master of Science in Economics",
-   "university": "Humboldt-Universität zu Berlin",
    "checks": [
     "The deadline is written as free text with conditions, so we don't convert it into a date. Read the original wording carefully and confirm on the course website."
    ]
@@ -4245,17 +4267,17 @@
    ]
   },
   {
-   "id": 3669,
+   "id": 9044,
    "name": "Mathematics (MSc)",
-   "university": "University of Göttingen",
+   "university": "Marburg University",
    "checks": [
     "The deadline is written as free text with conditions, so we don't convert it into a date. Read the original wording carefully and confirm on the course website."
    ]
   },
   {
-   "id": 9044,
+   "id": 3669,
    "name": "Mathematics (MSc)",
-   "university": "Marburg University",
+   "university": "University of Göttingen",
    "checks": [
     "The deadline is written as free text with conditions, so we don't convert it into a date. Read the original wording carefully and confirm on the course website."
    ]
