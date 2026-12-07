@@ -1,1 +1,20 @@
-{}
+{
+ "remonstration": {
+  "key": "remonstration",
+  "sourceName": "German Foreign Office – abolition of the remonstration procedure",
+  "url": "https://www.auswaertiges-amt.de/de/newsroom/2724844-2724844",
+  "added": [],
+  "removed": [],
+  "brokenFacts": [],
+  "firstSeen": "2026-12-07T13:59:37.407Z"
+ },
+ "daadScholarships": {
+  "key": "daadScholarships",
+  "sourceName": "DAAD scholarship database",
+  "url": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/",
+  "added": [],
+  "removed": [],
+  "brokenFacts": [],
+  "firstSeen": "2026-12-07T13:59:37.407Z"
+ }
+}
