@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-07T13:59:37.655Z",
+ "checkedAt": "2026-12-08T14:47:40.152Z",
  "facts": 21,
  "sources": 30,
  "skipped": [
@@ -41,28 +41,28 @@
    ]
   },
   "dmat-format": {
-   "lastOk": "2026-12-07T13:59:37.655Z"
+   "lastOk": "2026-12-08T14:47:40.152Z"
   },
   "dmat-score": {
-   "lastOk": "2026-12-07T13:59:37.655Z"
+   "lastOk": "2026-12-08T14:47:40.152Z"
   },
   "dmat-fee-dates": {
-   "lastOk": "2026-12-07T13:59:37.655Z"
+   "lastOk": "2026-12-08T14:47:40.152Z"
   },
   "blocked-account": {
-   "lastOk": "2026-12-07T13:59:37.655Z"
+   "lastOk": "2026-12-08T14:47:40.152Z"
   },
   "visa-portal-aps": {
-   "lastOk": "2026-12-07T13:59:37.655Z"
+   "lastOk": "2026-12-08T14:47:40.152Z"
   },
   "remonstration": {
-   "lastOk": "2026-12-07T13:59:37.655Z"
+   "lastOk": "2026-12-08T14:47:40.152Z"
   },
   "work-limit": {
-   "lastOk": "2026-12-07T13:59:37.655Z"
+   "lastOk": "2026-12-08T14:47:40.152Z"
   },
   "job-search-after": {
-   "lastOk": "2026-12-07T13:59:37.655Z"
+   "lastOk": "2026-12-08T14:47:40.152Z"
   },
   "anmeldung": {
    "lastOk": "2026-12-03T02:46:58.293Z"
@@ -71,39 +71,39 @@
    "lastOk": "2026-12-03T02:46:58.293Z"
   },
   "bw-fees": {
-   "lastOk": "2026-12-07T13:59:37.655Z"
+   "lastOk": "2026-12-08T14:47:40.152Z"
   },
   "tum-fees": {
-   "lastOk": "2026-12-07T13:59:37.655Z"
+   "lastOk": "2026-12-08T14:47:40.152Z"
   },
   "aps-process": {
-   "lastOk": "2026-12-07T13:59:37.655Z"
+   "lastOk": "2026-12-08T14:47:40.152Z"
   },
   "deutschlandstipendium": {
-   "lastOk": "2026-12-07T13:59:37.655Z"
+   "lastOk": "2026-12-08T14:47:40.152Z"
   },
   "daad-scholarships": {
-   "lastOk": "2026-12-07T13:59:37.655Z"
+   "lastOk": "2026-12-08T14:47:40.152Z"
   },
   "blue-card": {
-   "lastOk": "2026-12-07T13:59:37.655Z"
+   "lastOk": "2026-12-08T14:47:40.152Z"
   },
   "final-fail": {
-   "lastOk": "2026-12-07T13:59:37.655Z"
+   "lastOk": "2026-12-08T14:47:40.152Z"
   },
   "dw-german": {
-   "lastOk": "2026-12-07T13:59:37.655Z"
+   "lastOk": "2026-12-08T14:47:40.152Z"
   },
   "objection-deadline": {
    "lastOk": "2026-12-03T02:46:58.293Z"
   },
   "rundfunk-fee": {
-   "lastOk": "2026-12-07T13:59:37.655Z"
+   "lastOk": "2026-12-08T14:47:40.152Z"
   }
  },
  "live": {
   "dmat-who": {
-   "at": "2026-12-07T13:59:37.655Z",
+   "at": "2026-12-08T14:47:40.152Z",
    "sections": [
     {
      "source": "apsDmat",
@@ -126,7 +126,7 @@
    ]
   },
   "dmat-format": {
-   "at": "2026-12-07T13:59:37.655Z",
+   "at": "2026-12-08T14:47:40.152Z",
    "sections": [
     {
      "source": "dmatSite",
@@ -140,7 +140,7 @@
    ]
   },
   "dmat-score": {
-   "at": "2026-12-07T13:59:37.655Z",
+   "at": "2026-12-08T14:47:40.152Z",
    "sections": [
     {
      "source": "apsDmat",
@@ -154,7 +154,7 @@
    ]
   },
   "dmat-fee-dates": {
-   "at": "2026-12-07T13:59:37.655Z",
+   "at": "2026-12-08T14:47:40.152Z",
    "sections": [
     {
      "source": "dmatSite",
