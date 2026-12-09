@@ -316,6 +316,29 @@
      "Fragen zur Studienplatzbewerbung"
     ]
    }
+  },
+  {
+   "id": "auto-rundfunk-2026-12-08",
+   "publishedAt": "2026-12-09T17:11:11.933Z",
+   "title": "Changed: ARD ZDF Deutschlandradio Beitragsservice",
+   "summary": "The official page changed (noticed on 8 Dec 2026 and still the same a day later). The changed lines are quoted below word for word; open the page for the full context.",
+   "severity": "info",
+   "audience": [
+    "in-germany"
+   ],
+   "sources": [
+    {
+     "name": "ARD ZDF Deutschlandradio Beitragsservice",
+     "url": "https://www.rundfunkbeitrag.de/"
+    }
+   ],
+   "kind": "detected",
+   "quotes": {
+    "added": [
+     "Grundsätzlich gilt: Für jede Wohnung wird monatlich ein Rundfunkbeitrag von 18,36 Euro erhoben, unabhängig davon, wie viele Personen in dieser Wohnung leben."
+    ],
+    "removed": []
+   }
   }
  ]
 }

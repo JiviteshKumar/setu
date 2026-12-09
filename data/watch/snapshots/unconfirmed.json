@@ -6,17 +6,24 @@
   "added": [],
   "removed": [],
   "brokenFacts": [],
-  "firstSeen": "2026-12-08T14:47:39.976Z"
+  "firstSeen": "2026-12-09T17:11:11.933Z"
  },
- "rundfunk": {
-  "key": "rundfunk",
-  "sourceName": "ARD ZDF Deutschlandradio Beitragsservice",
-  "url": "https://www.rundfunkbeitrag.de/",
-  "added": [
-   "Grundsätzlich gilt: Für jede Wohnung wird monatlich ein Rundfunkbeitrag von 18,36 Euro erhoben, unabhängig davon, wie viele Personen in dieser Wohnung leben."
-  ],
+ "baJobs": {
+  "key": "baJobs",
+  "sourceName": "Federal Employment Agency (Bundesagentur für Arbeit) – Jobsuche",
+  "url": "https://www.arbeitsagentur.de/jobsuche/",
+  "added": [],
   "removed": [],
   "brokenFacts": [],
-  "firstSeen": "2026-12-08T14:47:39.976Z"
+  "firstSeen": "2026-12-09T17:11:11.933Z"
+ },
+ "charite": {
+  "key": "charite",
+  "sourceName": "Berlin Senate – Charité Universitätsmedizin Berlin",
+  "url": "https://www.berlin.de/sen/wissenschaft/einrichtungen/charite/artikel.646788.php",
+  "added": [],
+  "removed": [],
+  "brokenFacts": [],
+  "firstSeen": "2026-12-09T17:11:11.933Z"
  }
 }
