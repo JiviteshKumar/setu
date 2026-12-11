@@ -1,22 +1,4 @@
 {
- "blockedAccount": {
-  "key": "blockedAccount",
-  "sourceName": "German Missions in India – Studies visa (page dated 16 Feb 2026)",
-  "url": "https://india.diplo.de/in-en/service/2756350-2756350",
-  "added": [],
-  "removed": [],
-  "brokenFacts": [],
-  "firstSeen": "2026-12-10T18:43:41.657Z"
- },
- "indiaStudyVisa": {
-  "key": "indiaStudyVisa",
-  "sourceName": "German Missions in India – Studies visa",
-  "url": "https://india.diplo.de/in-en/service/2756350-2756350",
-  "added": [],
-  "removed": [],
-  "brokenFacts": [],
-  "firstSeen": "2026-12-10T18:43:41.657Z"
- },
  "tumFees": {
   "key": "tumFees",
   "sourceName": "TUM – tuition fees for students from non-EU countries",
@@ -24,19 +6,15 @@
   "added": [],
   "removed": [],
   "brokenFacts": [],
-  "firstSeen": "2026-12-10T18:43:41.657Z"
+  "firstSeen": "2026-12-11T19:59:26.708Z"
  },
  "enbBremen": {
   "key": "enbBremen",
   "sourceName": "University of Bremen – definitively failed (endgültig nicht bestanden)",
   "url": "https://www.uni-bremen.de/studium/starten-studieren/pruefungen/endgueltig-nicht-bestanden",
-  "added": [
-   "Bitte informieren Sie sich bei dem für Sie zuständigen Prüfungsamt, ob und, wenn ja, wie eine Prüfungsanmeldung für Prüfungen außerhalb des Moduls, in dem eine Prüfung endgültig nicht bestanden ist, erfolgen kann."
-  ],
-  "removed": [
-   "itte informieren Sie sich bei dem für Sie zuständigen Prüfungsamt, ob und, wenn ja, wie eine Prüfungsanmeldung für Prüfungen außerhalb des Moduls, in dem eine Prüfung endgültig nicht bestanden ist, erfolgen kann."
-  ],
+  "added": [],
+  "removed": [],
   "brokenFacts": [],
-  "firstSeen": "2026-12-10T18:43:41.657Z"
+  "firstSeen": "2026-12-11T19:59:26.708Z"
  }
 }

@@ -339,6 +339,31 @@
     ],
     "removed": []
    }
+  },
+  {
+   "id": "auto-enbBremen-2026-12-10",
+   "publishedAt": "2026-12-11T19:59:26.708Z",
+   "title": "Changed: University of Bremen – definitively failed (endgültig nicht bestanden)",
+   "summary": "The official page changed (noticed on 10 Dec 2026 and still the same a day later). The changed lines are quoted below word for word; open the page for the full context.",
+   "severity": "info",
+   "audience": [
+    "in-germany"
+   ],
+   "sources": [
+    {
+     "name": "University of Bremen – definitively failed (endgültig nicht bestanden)",
+     "url": "https://www.uni-bremen.de/studium/starten-studieren/pruefungen/endgueltig-nicht-bestanden"
+    }
+   ],
+   "kind": "detected",
+   "quotes": {
+    "added": [
+     "Bitte informieren Sie sich bei dem für Sie zuständigen Prüfungsamt, ob und, wenn ja, wie eine Prüfungsanmeldung für Prüfungen außerhalb des Moduls, in dem eine Prüfung endgültig nicht bestanden ist, erfolgen kann."
+    ],
+    "removed": [
+     "itte informieren Sie sich bei dem für Sie zuständigen Prüfungsamt, ob und, wenn ja, wie eine Prüfungsanmeldung für Prüfungen außerhalb des Moduls, in dem eine Prüfung endgültig nicht bestanden ist, erfolgen kann."
+    ]
+   }
   }
  ]
 }
