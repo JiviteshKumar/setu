@@ -32,6 +32,14 @@
     "detectedAt": "2026-11-15T12:25:52.437Z"
    }
   ],
+  "3763": [
+   {
+    "field": "Semester contribution",
+    "before": "159 EUR per semester",
+    "after": "188 EUR per semester",
+    "detectedAt": "2026-12-13T19:16:45.634Z"
+   }
+  ],
   "3799": [
    {
     "field": "Application deadline",
@@ -68,6 +76,58 @@
     "detectedAt": "2026-11-22T13:01:25.953Z"
    }
   ],
+  "3861": [
+   {
+    "field": "Semester contribution",
+    "before": "About 350 EUR per semester",
+    "after": "About 370 EUR per semester",
+    "detectedAt": "2026-12-13T19:16:45.634Z"
+   },
+   {
+    "field": "English requirement",
+    "before": "C1 required, please provide an official language certificate, e.g.: • TOEIC: 650 • Reading: 230 • Listening: 230 • Speaking: 80 • Writing: 110 • TOEFL iBT Home Edition (since 2026): 5 • Reading: 5 • Listening: 5 • Speaking: 5 • Writing: 5 • TOEFL iBT Home Edition (before 2026): 95 • Reading: 22 • Listening: 22 • Speaking: 22 • Writing: 24 • TOEFL iBT (since 2026): 5 • Reading: 5 • Listening: 5 • Speaking: 5 • Writing: 5 • TOEFL iBT (before 2026): 90 • Reading: 22 • Listening: 22 • Speaking: 22 • Writing: 24 • ISE Digital: 95 • Cambridge English Qualifications: C1 Advanced • ISE (paper edition): ISE III • IELTS Academic: 6.5",
+    "after": "C1 required, please provide an official language certificate, e.g.: • TOEIC: 945 • Reading: 455 • Listening: 490 • Speaking: 180 • Writing: 180 • TOEFL iBT Home Edition (since 2026): 5 • Reading: 5 • Listening: 5 • Speaking: 5 • Writing: 5 • TOEFL iBT Home Edition (before 2026): 95 • Reading: 24 • Listening: 22 • Speaking: 25 • Writing: 24 • TOEFL iBT (since 2026): 5 • Reading: 5 • Listening: 5 • Speaking: 5 • Writing: 5 • TOEFL iBT (before 2026): 95 • Reading: 24 • Listening: 22 • Speaking: 25 • Writing: 24 • ISE Digital: 105 • Cambridge English Qualifications: C1 Advanced • ISE (paper edition): ISE III • IELTS Academic: 7",
+    "detectedAt": "2026-12-13T19:16:45.634Z"
+   },
+   {
+    "field": "Admission requirements",
+    "before": "• Bachelor's degree or higher education degree equivalent to a Bachelor's degree in social or economic sciences with a least 180 ECTS credits and a minimum grade average of 2.5 according to the German grading system\n• Depending on an applicant’s prior education and training (if the admission committee identifies gaps or weak areas), conditional admission may be granted, requiring up to 30 ECTS credits in additional courses during the study programme. In such instances, the student may also be admitted for the following summer semester (the original application has to be for the winter semester). The additional classes will be determined individually by the IN-EAST examination board.\n• Complete set of application documents (see here )\n• Interview (conducted in English) if deemed necessary by the admission board",
+    "after": "• Bachelor's degree or higher education degree equivalent to a Bachelor's degree in social or economic sciences with a least 180 ECTS credits\n• Depending on an applicant's prior education and training (if the admission committee identifies gaps or weak areas), conditional admission may be granted, requiring up to 30 ECTS credits in additional courses during the study programme. In such instances, the student may also be admitted for the following summer semester (Note: the original application has to be for the winter semester). The additional classes will be determined individually by the IN-EAST examination board.\n• Complete set of application documents (see here )\n• Interview (conducted in English) if deemed necessary by the admission board",
+    "detectedAt": "2026-12-13T19:16:45.634Z"
+   }
+  ],
+  "3922": [
+   {
+    "field": "English requirement",
+    "before": "B2 required, please provide an official language certificate, e.g.: • ISE (paper edition): ISE II • PTE Academic: 59 • UNIcert® English: UNIcert® II • IELTS Academic: 5.5 • TOEIC: 785 • Reading: 385 • Listening: 400 • Speaking: 160 • Writing: 150 • TOEFL iBT (before 2026): 72 • Reading: 18 • Listening: 17 • Speaking: 20 • Writing: 17 • Cambridge English Qualifications Business (BEC) : B2 Business Vantage • Cambridge English Qualifications: B2 First",
+    "after": "B2 required, please provide an official language certificate, e.g.: • ISE (paper edition): ISE II • PTE Academic: 59 • UNIcert® English: UNIcert® II • IELTS Academic: 6 • TOEIC: 785 • Reading: 385 • Listening: 400 • Speaking: 160 • Writing: 150 • TOEFL iBT (before 2026): 72 • Reading: 18 • Listening: 17 • Speaking: 20 • Writing: 17 • Cambridge English Qualifications Business (BEC) : B2 Business Vantage • Cambridge English Qualifications: B2 First",
+    "detectedAt": "2026-12-13T19:16:45.634Z"
+   }
+  ],
+  "3928": [
+   {
+    "field": "Semester contribution",
+    "before": "159 EUR per semester",
+    "after": "188 EUR per semester",
+    "detectedAt": "2026-12-13T19:16:45.634Z"
+   }
+  ],
+  "3960": [
+   {
+    "field": "Semester contribution",
+    "before": "159 EUR per semester",
+    "after": "188 EUR per semester",
+    "detectedAt": "2026-12-13T19:16:45.634Z"
+   }
+  ],
+  "3971": [
+   {
+    "field": "English requirement",
+    "before": "B2 required, please provide an official language certificate, e.g.: • UNIcert® English: UNIcert® II • TOEIC: 785 • Reading: 385 • Listening: 400 • Speaking: 160 • Writing: 150 • TOEFL iBT (before 2026): 72 • Reading: 18 • Listening: 17 • Speaking: 20 • Writing: 17 • PTE Academic: 59 • ISE (paper edition): ISE II • Cambridge English Qualifications Business (BEC) : B2 Business Vantage • IELTS Academic: 5.5 • Cambridge English Qualifications: B2 First",
+    "after": "B2 required, please provide an official language certificate, e.g.: • UNIcert® English: UNIcert® II • TOEIC: 785 • Reading: 385 • Listening: 400 • Speaking: 160 • Writing: 150 • TOEFL iBT (before 2026): 72 • Reading: 18 • Listening: 17 • Speaking: 20 • Writing: 17 • PTE Academic: 59 • ISE (paper edition): ISE II • Cambridge English Qualifications Business (BEC) : B2 Business Vantage • IELTS Academic: 6 • Cambridge English Qualifications: B2 First",
+    "detectedAt": "2026-12-13T19:16:45.634Z"
+   }
+  ],
   "3972": [
    {
     "field": "Admission requirements",
@@ -88,6 +148,12 @@
     "before": "To apply, you need to have a good first (undergraduate) degree gained after a standard period of three years of full-time study with a cultural studies and business/economics focus. You must have received an average mark of 2.5 or better according to the German marking system (or the relevant foreign equivalent) or be ranked among the best 50% of your cohort.\nYou should also have:\n• a minimum of 40 ECTS credits in business administration/economics\n• a minimum of 40 ECTS credits in a subject included in module group B",
     "after": "To apply, you need to have a good first (undergraduate) degree gained after a standard period of three years of full-time study with a cultural studies and business/economics focus. You must have received an average mark of 2.5 or better according to the German marking system (or the relevant foreign equivalent) or be ranked among the best 50% of your cohort.\nYou should also have:\n• a minimum of 20 ECTS credits in business administration\n• a minimum of 20 ECTS credits in intercultural communication, cultural studies or intercultural management\n• a minimum of 10 ECTS credits in quantitative and/or qualitative research methods, of which 5 ECTS credits must be in data collection, data analysis, mathematics or statistics",
     "detectedAt": "2026-11-01T11:50:59.137Z"
+   },
+   {
+    "field": "English requirement",
+    "before": "B2 required, please provide an official language certificate, e.g.: • Cambridge English Qualifications: B2 First • Cambridge English Qualifications Business (BEC) : B2 Business Vantage • TOEFL iBT (before 2026): 72 • Reading: 18 • Listening: 17 • Speaking: 20 • Writing: 17 • TOEIC: 785 • Reading: 385 • Listening: 400 • Speaking: 160 • Writing: 150 • IELTS Academic: 5.5 • UNIcert® English: UNIcert® II • PTE Academic: 59 • ISE (paper edition): ISE II",
+    "after": "B2 required, please provide an official language certificate, e.g.: • Cambridge English Qualifications: B2 First • Cambridge English Qualifications Business (BEC) : B2 Business Vantage • TOEFL iBT (before 2026): 72 • Reading: 18 • Listening: 17 • Speaking: 20 • Writing: 17 • TOEIC: 785 • Reading: 385 • Listening: 400 • Speaking: 160 • Writing: 150 • IELTS Academic: 6 • UNIcert® English: UNIcert® II • PTE Academic: 59 • ISE (paper edition): ISE II",
+    "detectedAt": "2026-12-13T19:16:45.634Z"
    }
   ],
   "4062": [
@@ -126,6 +192,26 @@
     "detectedAt": "2026-11-01T11:50:59.137Z"
    }
   ],
+  "4280": [
+   {
+    "field": "Semester contribution",
+    "before": "About 350 EUR per semester",
+    "after": "About 370 EUR per semester",
+    "detectedAt": "2026-12-13T19:16:45.634Z"
+   },
+   {
+    "field": "English requirement",
+    "before": "C1 required, please provide an official language certificate, e.g.: • TOEIC: 650 • Reading: 230 • Listening: 230 • Speaking: 80 • Writing: 110 • TOEFL iBT Home Edition (since 2026): 5 • Reading: 5 • Listening: 5 • Speaking: 5 • Writing: 5 • TOEFL iBT Home Edition (before 2026): 90 • Reading: 22 • Listening: 22 • Speaking: 22 • Writing: 24 • TOEFL iBT (since 2026): 5 • Reading: 5 • Listening: 5 • Speaking: 5 • Writing: 5 • TOEFL iBT (before 2026): 90 • Reading: 22 • Listening: 22 • Speaking: 22 • Writing: 24 • ISE Digital: 95 • ISE (paper edition): ISE III • IELTS Academic: 6.5 • Cambridge English Qualifications: C1 Advanced",
+    "after": "C1 required, please provide an official language certificate, e.g.: • TOEIC: 945 • Reading: 455 • Listening: 490 • Speaking: 180 • Writing: 180 • TOEFL iBT Home Edition (since 2026): 5 • Reading: 5 • Listening: 5 • Speaking: 5 • Writing: 5 • TOEFL iBT Home Edition (before 2026): 95 • Reading: 24 • Listening: 22 • Speaking: 25 • Writing: 24 • TOEFL iBT (since 2026): 5 • Reading: 5 • Listening: 5 • Speaking: 5 • Writing: 5 • TOEFL iBT (before 2026): 95 • Reading: 24 • Listening: 22 • Speaking: 25 • Writing: 24 • ISE Digital: 95 • ISE (paper edition): ISE III • IELTS Academic: 7 • Cambridge English Qualifications: C1 Advanced",
+    "detectedAt": "2026-12-13T19:16:45.634Z"
+   },
+   {
+    "field": "Admission requirements",
+    "before": "• Bachelor's degree or higher education degree equivalent to a Bachelor's degree in East Asian / Asian regional studies, social or political sciences or economics with 240 ECTS credits and a minimum grade average of 2.5 according to the German grading system\n• Depending on an applicant’s prior education and training, conditional admission may be granted, requiring up to 30 ECTS credits in additional courses during the study programme (for example, for applicants with a BA degree of less than 240 ECTS credits in total, or if the admission committee identifies gaps or weak areas). In this case, the student can also be admitted for the following summer semester (the original application has to be for the winter semester). Additional classes will be determined individually by the IN-EAST examination board.\n• Complete set of application documents (see here )\n• Interview (conducted in English) if deemed necessary by the admission board",
+    "after": "• Bachelor's degree or higher education degree equivalent to a Bachelor's degree in East Asian / Asian regional studies, social or political sciences or economics with 240 ECTS credits\n• Depending on an applicant's prior education and training, conditional admission may be granted, requiring up to 30 ECTS credits in additional courses during the study programme (for example, for applicants with a BA degree of less than 240 ECTS credits in total, or if the admission committee identifies gaps or weak areas). In this case, the student can also be admitted for the following summer semester (the original application has to be for the winter semester). Additional classes will be determined individually by the IN-EAST examination board.\n• Complete set of application documents (see here )\n• Interview (conducted in English) if deemed necessary by the admission board",
+    "detectedAt": "2026-12-13T19:16:45.634Z"
+   }
+  ],
   "4411": [
    {
     "field": "Admission requirements",
@@ -146,6 +232,14 @@
     "before": "Applicants are required to prove...\n• A completed Bachelor's programme (or equivalent) with a profile in the natural sciences or engineering\n• Subject-specific knowledge in the fields of biotechnology, biochemistry, organic chemistry, molecular biology, microbiology, and process engineering (at least 75 points)\n• Documented proof of good English language skills (level B2)",
     "after": "Applicants are required to prove...\n• A completed Bachelor's programme (or equivalent) with a profile in the natural sciences or engineering\n• Subject-specific knowledge in the fields of biotechnology, biochemistry, organic chemistry, molecular biology, microbiology, and process engineering (at least 80 points out of 130)\n• Documented proof of good English language skills (level B2)\n• A score of at least 50% on an electronic aptitude test",
     "detectedAt": "2026-11-08T11:55:31.084Z"
+   }
+  ],
+  "4455": [
+   {
+    "field": "English requirement",
+    "before": "B2 required, please provide an official language certificate, e.g.: • TOEFL iBT (before 2026): 87 • Reading: 21 • Listening: 21 • Speaking: 23 • Writing: 22 • IELTS Academic: 5.5 • Cambridge English Qualifications: C1 Advanced",
+    "after": "B2 required, please provide an official language certificate, e.g.: • TOEFL iBT (before 2026): 87 • Reading: 21 • Listening: 21 • Speaking: 23 • Writing: 22 • IELTS Academic: 6 • Cambridge English Qualifications: C1 Advanced",
+    "detectedAt": "2026-12-13T19:16:45.634Z"
    }
   ],
   "4456": [
@@ -200,6 +294,14 @@
     "before": "B2 required, please provide an official language certificate, e.g.: • TOEFL iBT Home Edition (since 2026): 4 • Reading: 4 • Listening: 4 • Speaking: 4 • Writing: 4 • TOEFL iBT Home Edition (before 2026): 72 • Reading: 18 • Listening: 17 • Speaking: 20 • Writing: 17 • TOEFL iBT (since 2026): 4 • Reading: 4 • Listening: 4 • Speaking: 4 • Writing: 4 • TOEFL iBT (before 2026): 72 • Reading: 18 • Listening: 17 • Speaking: 20 • Writing: 17 • telc English: telc English B2-C1 University • PTE Academic: 59 • IELTS Academic: 5.5 • Cambridge English Qualifications Business (BEC) : B2 Business Vantage • Cambridge English Qualifications: B2 First",
     "after": "C1 required, please provide an official language certificate, e.g.: • Oxford Test of English: 141 • TOEFL iBT Home Edition (since 2026): 5 • Reading: 5 • Listening: 5 • Speaking: 5 • Writing: 5 • TOEFL iBT Home Edition (before 2026): 95 • Reading: 24 • Listening: 22 • Speaking: 25 • Writing: 24 • TOEFL iBT (since 2026): 5 • Reading: 5 • Listening: 5 • Speaking: 5 • Writing: 5 • TOEFL iBT (before 2026): 95 • Reading: 24 • Listening: 22 • Speaking: 25 • Writing: 24 • PTE Academic: 76 • IELTS Academic: 7 • Cambridge English Qualifications Business (BEC) : C1 Business Higher • Cambridge English Qualifications: C1 Advanced",
     "detectedAt": "2026-11-01T11:50:59.137Z"
+   }
+  ],
+  "5367": [
+   {
+    "field": "English requirement",
+    "before": "B2 required, please provide an official language certificate, e.g.: • UNIcert® English: UNIcert® II • ISE (paper edition): ISE II • PTE Academic: 59 • TOEIC: 785 • Reading: 385 • Listening: 400 • Speaking: 160 • Writing: 150 • TOEFL iBT (before 2026): 72 • Reading: 18 • Listening: 17 • Speaking: 20 • Writing: 17 • Cambridge English Qualifications Business (BEC) : B2 Business Vantage • IELTS Academic: 5.5 • Cambridge English Qualifications: B2 First",
+    "after": "B2 required, please provide an official language certificate, e.g.: • UNIcert® English: UNIcert® II • ISE (paper edition): ISE II • PTE Academic: 59 • TOEIC: 785 • Reading: 385 • Listening: 400 • Speaking: 160 • Writing: 150 • TOEFL iBT (before 2026): 72 • Reading: 18 • Listening: 17 • Speaking: 20 • Writing: 17 • Cambridge English Qualifications Business (BEC) : B2 Business Vantage • IELTS Academic: 6 • Cambridge English Qualifications: B2 First",
+    "detectedAt": "2026-12-13T19:16:45.634Z"
    }
   ],
   "5395": [
@@ -290,6 +392,14 @@
     "detectedAt": "2026-11-29T13:24:57.671Z"
    }
   ],
+  "6298": [
+   {
+    "field": "English requirement",
+    "before": "B2 required, please provide an official language certificate, e.g.: • TOEFL iBT (before 2026): 72 • Reading: 18 • Listening: 17 • Speaking: 20 • Writing: 17 • PTE Academic: 59 • ISE (paper edition): ISE II • IELTS Academic: 5.5 • Cambridge English Qualifications Business (BEC) : B2 Business Vantage • Cambridge English Qualifications: B2 First • UNIcert® English: UNIcert® II",
+    "after": "B2 required, please provide an official language certificate, e.g.: • TOEFL iBT (before 2026): 72 • Reading: 18 • Listening: 17 • Speaking: 20 • Writing: 17 • PTE Academic: 59 • ISE (paper edition): ISE II • IELTS Academic: 6 • Cambridge English Qualifications Business (BEC) : B2 Business Vantage • Cambridge English Qualifications: B2 First • UNIcert® English: UNIcert® II",
+    "detectedAt": "2026-12-13T19:16:45.634Z"
+   }
+  ],
   "7030": [
    {
     "field": "English requirement",
@@ -304,6 +414,22 @@
     "before": "• Academic requirements include a German \"Diplom\" degree, a Bachelor's degree, or an equivalent qualification with three and a half years of study in a technical field such as electrical engineering, mechanical engineering, chemical engineering, natural sciences, information science, etc.\n• A minimum of one year of postgraduate full time work experience is compulsory.\n• Reliable and certified English language skills are required.\nApplicants originating from China, India, or Vietnam additionally have to hand in the original certificate of the academic assessment office issued by the German embassy (“Akademische Prüfstelle”). Your application cannot be processed without this certificate. You may find further information here:\n• Akademische Prüfstelle des Kulturreferates der Deutschen Botschaft Peking (APS) / academic assessment office at the German Embassy Peking/Beijing: https://www.aps.org.cn/\n• Academic Evaluation Center Science Section of the German Embassy New Delhi: https://aps-india.de/\n• Akademische Prüfstelle des Kulturreferates der Deutschen Botschaft Hanoi (APS) / academic assessment office at the German Embassy Hanoi: http://www.hanoi.diplo.de/",
     "after": "• Academic requirements include a German \"Diplom\" degree, a Bachelor's degree, or an equivalent qualification with three and a half years of study in a technical field such as electrical engineering, mechanical engineering, chemical engineering, natural sciences, information science, etc.\n• A minimum of one year of postgraduate full time work experience is compulsory.\n• Reliable and certified English language skills are required.\nApplicants originating from China, India, or Vietnam additionally have to hand in the original certificate of the academic assessment office issued by the German embassy (“Akademische Prüfstelle”). Your application cannot be processed without this certificate. You may find further information here:\n• Akademische Prüfstelle des Kulturreferates der Deutschen Botschaft Peking (APS) / academic assessment office at the German Embassy Peking/Beijing: https://www.aps.org.cn/\n• Academic Evaluation Center Science Section of the German Embassy New Delhi: https://aps-india.de/\n• Akademische Prüfstelle des Kulturreferates der Deutschen Botschaft Hanoi (APS) / academic assessment office at the German Embassy Hanoi: http://www.hanoi.diplo.de/\ndMAT Test INDIA\nApplicants from India applying for the summer semester 2027 onwards are required to take the dMAT test. Further information on registration and authorised test centres can be found here: https://www.d-mat.de/en/dmat-in-india/ .",
     "detectedAt": "2026-11-15T12:25:52.437Z"
+   }
+  ],
+  "7077": [
+   {
+    "field": "English requirement",
+    "before": "B2 required, please provide an official language certificate, e.g.: • UNIcert® English: UNIcert® II • TOEIC: 785 • Reading: 385 • Listening: 400 • Speaking: 160 • Writing: 150 • TOEFL iBT (before 2026): 72 • Reading: 18 • Listening: 17 • Speaking: 20 • Writing: 17 • PTE Academic: 59 • ISE (paper edition): ISE II • IELTS Academic: 5.5 • Cambridge English Qualifications Business (BEC) : B2 Business Vantage • Cambridge English Qualifications: B2 First",
+    "after": "B2 required, please provide an official language certificate, e.g.: • UNIcert® English: UNIcert® II • TOEIC: 785 • Reading: 385 • Listening: 400 • Speaking: 160 • Writing: 150 • TOEFL iBT (before 2026): 72 • Reading: 18 • Listening: 17 • Speaking: 20 • Writing: 17 • PTE Academic: 59 • ISE (paper edition): ISE II • IELTS Academic: 6 • Cambridge English Qualifications Business (BEC) : B2 Business Vantage • Cambridge English Qualifications: B2 First",
+    "detectedAt": "2026-12-13T19:16:45.634Z"
+   }
+  ],
+  "7784": [
+   {
+    "field": "English requirement",
+    "before": "B2 required, please provide an official language certificate, e.g.: • UNIcert® English: UNIcert® II • TOEIC: 785 • Reading: 385 • Listening: 400 • Speaking: 160 • Writing: 150 • TOEFL iBT (before 2026): 72 • Reading: 18 • Listening: 17 • Speaking: 20 • Writing: 17 • PTE Academic: 59 • ISE (paper edition): ISE II • IELTS Academic: 5.5 • Cambridge English Qualifications Business (BEC) : B2 Business Vantage • Cambridge English Qualifications: B2 First",
+    "after": "B2 required, please provide an official language certificate, e.g.: • UNIcert® English: UNIcert® II • TOEIC: 785 • Reading: 385 • Listening: 400 • Speaking: 160 • Writing: 150 • TOEFL iBT (before 2026): 72 • Reading: 18 • Listening: 17 • Speaking: 20 • Writing: 17 • PTE Academic: 59 • ISE (paper edition): ISE II • IELTS Academic: 6 • Cambridge English Qualifications Business (BEC) : B2 Business Vantage • Cambridge English Qualifications: B2 First",
+    "detectedAt": "2026-12-13T19:16:45.634Z"
    }
   ],
   "7852": [
@@ -384,6 +510,14 @@
     "before": "182.10 EUR including a semester ticket for free public transport in the city of Würzburg",
     "after": "187.80 EUR including a semester ticket for free public transport in the city of Würzburg",
     "detectedAt": "2026-12-06T13:23:43.079Z"
+   }
+  ],
+  "8899": [
+   {
+    "field": "Admission requirements",
+    "before": "Bachelor's degree (or equivalent) in social sciences, law, economics, media or communication studies, history, philosophy, or cultural studies with the degree comprising at least 65 credits in political science and/or law\nEnglish at B2 and French at level B1 are additional admission requirements.\nFor further information, e.g. on the recognition of foreign degrees from non-EU countries, please consult our website.",
+    "after": "Bachelor's degree (or equivalent) in social sciences, law, economics, media or communication studies, history, philosophy, or cultural studies with the degree comprising at least 60 credits in political science and/or law\nEnglish at B2 and French at level B1 are additional admission requirements.\nFor further information, e.g. on the recognition of foreign degrees from non-EU countries, please consult our website.",
+    "detectedAt": "2026-12-13T19:16:45.634Z"
    }
   ],
   "8996": [
@@ -568,6 +702,22 @@
     "detectedAt": "2026-11-01T11:50:59.137Z"
    }
   ],
+  "10672": [
+   {
+    "field": "English requirement",
+    "before": "B2 required, please provide an official language certificate, e.g.: • UNIcert® English: UNIcert® II • TOEIC: 785 • Reading: 385 • Listening: 400 • Speaking: 160 • Writing: 150 • TOEFL iBT (before 2026): 72 • Reading: 18 • Listening: 17 • Speaking: 20 • Writing: 17 • PTE Academic: 59 • ISE (paper edition): ISE II • IELTS Academic: 5.5 • Cambridge English Qualifications Business (BEC) : B2 Business Vantage • Cambridge English Qualifications: B2 First",
+    "after": "B2 required, please provide an official language certificate, e.g.: • UNIcert® English: UNIcert® II • TOEIC: 785 • Reading: 385 • Listening: 400 • Speaking: 160 • Writing: 150 • TOEFL iBT (before 2026): 72 • Reading: 18 • Listening: 17 • Speaking: 20 • Writing: 17 • PTE Academic: 59 • ISE (paper edition): ISE II • IELTS Academic: 6 • Cambridge English Qualifications Business (BEC) : B2 Business Vantage • Cambridge English Qualifications: B2 First",
+    "detectedAt": "2026-12-13T19:16:45.634Z"
+   }
+  ],
+  "10673": [
+   {
+    "field": "English requirement",
+    "before": "B2 required, please provide an official language certificate, e.g.: • UNIcert® English: UNIcert® II • TOEIC: 785 • Reading: 385 • Listening: 400 • Speaking: 160 • Writing: 150 • TOEFL iBT (before 2026): 72 • Reading: 18 • Listening: 17 • Speaking: 20 • Writing: 17 • PTE Academic: 59 • ISE (paper edition): ISE II • IELTS Academic: 5.5 • Cambridge English Qualifications Business (BEC) : B2 Business Vantage • Cambridge English Qualifications: B2 First",
+    "after": "B2 required, please provide an official language certificate, e.g.: • UNIcert® English: UNIcert® II • TOEIC: 785 • Reading: 385 • Listening: 400 • Speaking: 160 • Writing: 150 • TOEFL iBT (before 2026): 72 • Reading: 18 • Listening: 17 • Speaking: 20 • Writing: 17 • PTE Academic: 59 • ISE (paper edition): ISE II • IELTS Academic: 6 • Cambridge English Qualifications Business (BEC) : B2 Business Vantage • Cambridge English Qualifications: B2 First",
+    "detectedAt": "2026-12-13T19:16:45.634Z"
+   }
+  ],
   "11011": [
    {
     "field": "Application deadline",
@@ -582,6 +732,22 @@
     "before": "Listed in the DAAD database",
     "after": "No longer listed — check the university website",
     "detectedAt": "2026-11-22T13:01:25.953Z"
+   }
+  ],
+  "11057": [
+   {
+    "field": "Semester contribution",
+    "before": "159 EUR per semester",
+    "after": "188 EUR per semester",
+    "detectedAt": "2026-12-13T19:16:45.634Z"
+   }
+  ],
+  "11058": [
+   {
+    "field": "Semester contribution",
+    "before": "159 EUR per semester",
+    "after": "188 EUR per semester",
+    "detectedAt": "2026-12-13T19:16:45.634Z"
    }
   ],
   "11069": [
@@ -610,6 +776,38 @@
     "before": "The following is valid for applicants from: all countries For the summer semester: 15 September 2026 - 15 December 2026",
     "after": "The following is valid for applicants from: non-EU countries For the summer semester: 15 September 2026 - 15 December 2026 The following is valid for applicants from: EU countries For the summer semester: 15 September 2026 - 15 February 2027",
     "detectedAt": "2026-11-29T13:24:57.671Z"
+   }
+  ],
+  "11097": [
+   {
+    "field": "Application deadline",
+    "before": "The following is valid for applicants from: all countries For the winter semester: until 15 July",
+    "after": "The following is valid for applicants from: all countries For the winter semester: 1 May - 15 July",
+    "detectedAt": "2026-12-13T19:16:45.634Z"
+   },
+   {
+    "field": "Tuition fee",
+    "before": "The following tuition fees apply for applicants from: all countries 1,200 EUR",
+    "after": "The following tuition fees apply for applicants from: all countries 1,500 EUR",
+    "detectedAt": "2026-12-13T19:16:45.634Z"
+   },
+   {
+    "field": "Semester contribution",
+    "before": "Included in tuition fee",
+    "after": "Included in tuition fee as well as the \"Deutschland-Ticket\"",
+    "detectedAt": "2026-12-13T19:16:45.634Z"
+   },
+   {
+    "field": "Admission requirements",
+    "before": "• First professional degree (Bachelor’s, Diploma, or equivalent) from a German or foreign university in the fields of economics, logistics, or maritime engineering, with a minimum of 180 credit points (ECTS) under the European Credit Transfer System (ECTS)\n• The overall grade of the certificate confirming this degree must be at least 2.5 for comparable grade systems or a GPA of 3.75/5.0 for non‐comparable grade systems.\n• A relevant professional practice can improve the overall grade in such a way that an improvement by 0.1 is possible for each completed professional year, but not more than four years. If the overall grade is 3.0 or worse, there is no approval possible according to the decision of the examination board.\n• Applicants must demonstrate English proficiency at a minimum of the B1 level through a language certificate and an interview, or alternatively, through a Bachelor’s degree earned in English. Applicants whose native language is English are not required to provide such proof. Any questions regarding this requirement will be decided by the admissions committee.",
+    "after": "• First professional degree ( Bachelor’s, Diploma, or equivalent ) from a German or foreign university in the fields of economics, logistics, or maritime engineering, with a minimum of 180 credit points (ECTS) under the European Credit Transfer System (ECTS)\n• The overall grade of the certificate confirming this degree must be at least 2.5 for comparable grade systems or a GPA of 3.75/5.0 for non‐comparable grade systems.\n• A relevant professional practice can improve the overall grade in such a way that an improvement by 0.1 is possible for each completed professional year, but not more than four years. If the overall grade is 3.0 or worse, there is no approval possible according to the decision of the examination board.\n• Applicants must demonstrate English proficiency at a minimum of the B1 level through a language certificate and an interview, or alternatively, through a Bachelor’s degree earned in English. Applicants whose native language is English are not required to provide such proof.\nAny questions regarding this requirement will be decided by the admissions committee.\nhttps://fiw.hs-wismar.de/en/bereiche/sal/degree-courses/marine-transportation-master-m-sc/",
+    "detectedAt": "2026-12-13T19:16:45.634Z"
+   },
+   {
+    "field": "How to apply",
+    "before": "Please apply via e-mail .",
+    "after": "Please check this website .",
+    "detectedAt": "2026-12-13T19:16:45.634Z"
    }
   ],
   "11152": [

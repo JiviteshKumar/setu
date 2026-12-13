@@ -1,5 +1,5 @@
 {
- "builtAt": "2026-12-06T13:23:43.184Z",
+ "builtAt": "2026-12-13T19:16:45.703Z",
  "unmatchedOrFlagged": [
   {
    "id": 6527,
@@ -318,6 +318,12 @@
    "programme": "Hydrogen Technology",
    "university": "Rosenheim Technical University of Applied Sciences",
    "issue": "matched to Technische Hochschule Rosenheim (Rosenheim) via university link, but DAAD city is Burghausen — branch campus?"
+  },
+  {
+   "id": 11308,
+   "programme": "Indo-German Dual MBA",
+   "university": "Baden-Wuerttemberg Cooperative State University",
+   "issue": "matched to Duale Hochschule Baden-Württemberg (Stuttgart) via university link, but DAAD city is Heilbronn — branch campus?"
   },
   {
    "id": 9995,
@@ -1311,17 +1317,17 @@
    ]
   },
   {
-   "id": 6937,
+   "id": 11305,
    "name": "Artificial Intelligence and Data Science",
-   "university": "Heinrich Heine University Düsseldorf",
+   "university": "University of Kassel",
    "checks": [
     "The deadline is written as free text with conditions, so we don't convert it into a date. Read the original wording carefully and confirm on the course website."
    ]
   },
   {
-   "id": 11305,
+   "id": 6937,
    "name": "Artificial Intelligence and Data Science",
-   "university": "University of Kassel",
+   "university": "Heinrich Heine University Düsseldorf",
    "checks": [
     "The deadline is written as free text with conditions, so we don't convert it into a date. Read the original wording carefully and confirm on the course website."
    ]
@@ -1514,6 +1520,14 @@
    "id": 4264,
    "name": "British Studies (MA)",
    "university": "University of Regensburg",
+   "checks": [
+    "The deadline is written as free text with conditions, so we don't convert it into a date. Read the original wording carefully and confirm on the course website."
+   ]
+  },
+  {
+   "id": 11310,
+   "name": "Business Consulting (MA)",
+   "university": "Harz University of Applied Sciences",
    "checks": [
     "The deadline is written as free text with conditions, so we don't convert it into a date. Read the original wording carefully and confirm on the course website."
    ]
@@ -2475,6 +2489,14 @@
    "id": 6257,
    "name": "Immunobiology: From Molecules to Integrative Systems",
    "university": "University of Bonn",
+   "checks": [
+    "The deadline is written as free text with conditions, so we don't convert it into a date. Read the original wording carefully and confirm on the course website."
+   ]
+  },
+  {
+   "id": 11308,
+   "name": "Indo-German Dual MBA",
+   "university": "Baden-Wuerttemberg Cooperative State University",
    "checks": [
     "The deadline is written as free text with conditions, so we don't convert it into a date. Read the original wording carefully and confirm on the course website."
    ]
@@ -3603,14 +3625,6 @@
    ]
   },
   {
-   "id": 6323,
-   "name": "Master of Science in Economics",
-   "university": "Humboldt-Universität zu Berlin",
-   "checks": [
-    "The deadline is written as free text with conditions, so we don't convert it into a date. Read the original wording carefully and confirm on the course website."
-   ]
-  },
-  {
    "id": 11111,
    "name": "Master of Science in Economics",
    "university": "Leipzig University",
@@ -3622,6 +3636,14 @@
    "id": 4275,
    "name": "Master of Science in Economics",
    "university": "Kiel University",
+   "checks": [
+    "The deadline is written as free text with conditions, so we don't convert it into a date. Read the original wording carefully and confirm on the course website."
+   ]
+  },
+  {
+   "id": 6323,
+   "name": "Master of Science in Economics",
+   "university": "Humboldt-Universität zu Berlin",
    "checks": [
     "The deadline is written as free text with conditions, so we don't convert it into a date. Read the original wording carefully and confirm on the course website."
    ]
