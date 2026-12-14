@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-13T18:11:37.099Z",
+ "checkedAt": "2026-12-14T19:50:44.446Z",
  "facts": 21,
  "sources": 30,
  "skipped": [
@@ -15,18 +15,6 @@
    "problem": "source unreachable: fetch failed (UND_ERR_CONNECT_TIMEOUT)"
   },
   {
-   "source": "https://india.diplo.de/in-en/service/2756350-2756350",
-   "problem": "source unreachable: HTTP 400"
-  },
-  {
-   "source": "https://india.diplo.de/in-en/service/2756350-2756350",
-   "problem": "source unreachable: HTTP 400"
-  },
-  {
-   "source": "https://www.auswaertiges-amt.de/de/newsroom/2724844-2724844",
-   "problem": "source unreachable: HTTP 400"
-  },
-  {
    "source": "https://www.hochschulkompass.de/hochschulen/downloads.html",
    "problem": "source unreachable: HTTP 503"
   },
@@ -39,8 +27,8 @@
    "problem": "source unreachable: fetch failed (UND_ERR_CONNECT_TIMEOUT)"
   },
   {
-   "source": "https://tiflis.diplo.de/ge-de/service/visum/2722112-2722112",
-   "problem": "source unreachable: HTTP 400"
+   "source": "https://www.berlin.de/sen/wissenschaft/einrichtungen/charite/artikel.646788.php",
+   "problem": "source unreachable: HTTP 403"
   },
   {
    "fact": "dmat-who",
@@ -57,28 +45,28 @@
    ]
   },
   "dmat-format": {
-   "lastOk": "2026-12-13T18:11:37.099Z"
+   "lastOk": "2026-12-14T19:50:44.446Z"
   },
   "dmat-score": {
-   "lastOk": "2026-12-13T18:11:37.099Z"
+   "lastOk": "2026-12-14T19:50:44.446Z"
   },
   "dmat-fee-dates": {
-   "lastOk": "2026-12-13T18:11:37.099Z"
+   "lastOk": "2026-12-14T19:50:44.446Z"
   },
   "blocked-account": {
-   "lastOk": "2026-12-12T18:43:29.227Z"
+   "lastOk": "2026-12-14T19:50:44.446Z"
   },
   "visa-portal-aps": {
-   "lastOk": "2026-12-12T18:43:29.227Z"
+   "lastOk": "2026-12-14T19:50:44.446Z"
   },
   "remonstration": {
-   "lastOk": "2026-12-12T18:43:29.227Z"
+   "lastOk": "2026-12-14T19:50:44.446Z"
   },
   "work-limit": {
-   "lastOk": "2026-12-13T18:11:37.099Z"
+   "lastOk": "2026-12-14T19:50:44.446Z"
   },
   "job-search-after": {
-   "lastOk": "2026-12-13T18:11:37.099Z"
+   "lastOk": "2026-12-14T19:50:44.446Z"
   },
   "anmeldung": {
    "lastOk": "2026-12-03T02:46:58.293Z"
@@ -87,39 +75,39 @@
    "lastOk": "2026-12-03T02:46:58.293Z"
   },
   "bw-fees": {
-   "lastOk": "2026-12-13T18:11:37.099Z"
+   "lastOk": "2026-12-14T19:50:44.446Z"
   },
   "tum-fees": {
-   "lastOk": "2026-12-13T18:11:37.099Z"
+   "lastOk": "2026-12-14T19:50:44.446Z"
   },
   "aps-process": {
-   "lastOk": "2026-12-13T18:11:37.099Z"
+   "lastOk": "2026-12-14T19:50:44.446Z"
   },
   "deutschlandstipendium": {
-   "lastOk": "2026-12-13T18:11:37.099Z"
+   "lastOk": "2026-12-14T19:50:44.446Z"
   },
   "daad-scholarships": {
-   "lastOk": "2026-12-13T18:11:37.099Z"
+   "lastOk": "2026-12-14T19:50:44.446Z"
   },
   "blue-card": {
-   "lastOk": "2026-12-12T18:43:29.227Z"
+   "lastOk": "2026-12-14T19:50:44.446Z"
   },
   "final-fail": {
-   "lastOk": "2026-12-13T18:11:37.099Z"
+   "lastOk": "2026-12-14T19:50:44.446Z"
   },
   "dw-german": {
-   "lastOk": "2026-12-13T18:11:37.099Z"
+   "lastOk": "2026-12-14T19:50:44.446Z"
   },
   "objection-deadline": {
    "lastOk": "2026-12-03T02:46:58.293Z"
   },
   "rundfunk-fee": {
-   "lastOk": "2026-12-13T18:11:37.099Z"
+   "lastOk": "2026-12-14T19:50:44.446Z"
   }
  },
  "live": {
   "dmat-who": {
-   "at": "2026-12-13T18:11:37.099Z",
+   "at": "2026-12-14T19:50:44.446Z",
    "sections": [
     {
      "source": "apsDmat",
@@ -142,7 +130,7 @@
    ]
   },
   "dmat-format": {
-   "at": "2026-12-13T18:11:37.099Z",
+   "at": "2026-12-14T19:50:44.446Z",
    "sections": [
     {
      "source": "dmatSite",
@@ -156,7 +144,7 @@
    ]
   },
   "dmat-score": {
-   "at": "2026-12-13T18:11:37.099Z",
+   "at": "2026-12-14T19:50:44.446Z",
    "sections": [
     {
      "source": "apsDmat",
@@ -170,7 +158,7 @@
    ]
   },
   "dmat-fee-dates": {
-   "at": "2026-12-13T18:11:37.099Z",
+   "at": "2026-12-14T19:50:44.446Z",
    "sections": [
     {
      "source": "dmatSite",

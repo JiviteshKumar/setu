@@ -241,6 +241,4 @@ Computation, Information and Technology
 Social Sciences and Technology
 TUM Partners of Excellence
 Airbus · Altana · Audi · Bayerischer Bauindustrieverband · BMW · Bosch · Busch Vacuum · Clariant · Dräxlmaier · Evonik Industries · Google · Herrenknecht · HUAWEI · Infineon · Linde · MAN · Nestlé · Rohde & Schwarz · RWE · SAP · SGL Carbon · Siemens · TRUMPF · TÜV-Süd · Vereinigung der Bayerischen Wirtschaft · Volkswagen · Wacker Chemie
-At this point the AI chatbot TUM StudiAssist (provider: StudiAssist) is integrated. When displaying,
-find more information and the possibility to revoke your consent at
 Activate TUM StudiAssist chatbot
