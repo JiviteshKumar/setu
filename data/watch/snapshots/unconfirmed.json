@@ -1,13 +1,4 @@
 {
- "remonstration": {
-  "key": "remonstration",
-  "sourceName": "German Foreign Office – abolition of the remonstration procedure",
-  "url": "https://www.auswaertiges-amt.de/de/newsroom/2724844-2724844",
-  "added": [],
-  "removed": [],
-  "brokenFacts": [],
-  "firstSeen": "2026-12-14T19:50:44.225Z"
- },
  "tumFees": {
   "key": "tumFees",
   "sourceName": "TUM – tuition fees for students from non-EU countries",
@@ -15,24 +6,17 @@
   "added": [],
   "removed": [],
   "brokenFacts": [],
-  "firstSeen": "2026-12-14T19:50:44.225Z"
- },
- "ecb": {
-  "key": "ecb",
-  "sourceName": "European Central Bank – euro reference rates",
-  "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
-  "added": [],
-  "removed": [],
-  "brokenFacts": [],
-  "firstSeen": "2026-12-14T19:50:44.225Z"
+  "firstSeen": "2026-12-15T23:32:45.413Z"
  },
  "enbBremen": {
   "key": "enbBremen",
   "sourceName": "University of Bremen – definitively failed (endgültig nicht bestanden)",
   "url": "https://www.uni-bremen.de/studium/starten-studieren/pruefungen/endgueltig-nicht-bestanden",
-  "added": [],
+  "added": [
+   "Open Research Europe: Open Access für alle – ohne Gebühren"
+  ],
   "removed": [],
   "brokenFacts": [],
-  "firstSeen": "2026-12-14T19:50:44.225Z"
+  "firstSeen": "2026-12-15T23:32:45.413Z"
  }
 }
