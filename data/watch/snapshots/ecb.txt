@@ -35,7 +35,9 @@ Latest Financial Stability Review
 TARGET Services • Shared features
 TIPS • Cross-border payments
 TARGET professional use documents & links • Shared features documents & links
-Tokenisation and DLT • Appia
+Tokenisation and DLT • Appia • Governance
+Stakeholder engagement • Standardisation
+Public-private partnerships
 Retail payments • Retail payments strategy
 Collateral management harmonisation • SCoRE
 Cyber resilience • Financial market infrastructures
