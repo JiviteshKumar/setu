@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-16T14:45:20.980Z",
+ "checkedAt": "2026-12-17T10:17:47.341Z",
  "facts": 21,
  "sources": 30,
  "skipped": [
@@ -34,6 +34,11 @@
    "fact": "dmat-who",
    "source": "https://aps-india.de/dmat/",
    "problem": "anchor \"B\\.Tech or B\\.Eng regardless of specialization\" no longer found — the official page changed"
+  },
+  {
+   "fact": "dmat-fee-dates",
+   "source": "https://www.d-mat.de/en/dmat-in-india/",
+   "problem": "anchor \"05 April 2027\" no longer found — the official page changed"
   }
  ],
  "status": {
@@ -45,28 +50,32 @@
    ]
   },
   "dmat-format": {
-   "lastOk": "2026-12-16T14:45:20.980Z"
+   "lastOk": "2026-12-17T10:17:47.341Z"
   },
   "dmat-score": {
-   "lastOk": "2026-12-16T14:45:20.980Z"
+   "lastOk": "2026-12-17T10:17:47.341Z"
   },
   "dmat-fee-dates": {
-   "lastOk": "2026-12-16T14:45:20.980Z"
+   "lastOk": "2026-12-16T14:45:20.980Z",
+   "brokenSince": "2026-12-17T10:17:47.341Z",
+   "missing": [
+    "05 April 2027"
+   ]
   },
   "blocked-account": {
-   "lastOk": "2026-12-16T14:45:20.980Z"
+   "lastOk": "2026-12-17T10:17:47.341Z"
   },
   "visa-portal-aps": {
-   "lastOk": "2026-12-16T14:45:20.980Z"
+   "lastOk": "2026-12-17T10:17:47.341Z"
   },
   "remonstration": {
-   "lastOk": "2026-12-16T14:45:20.980Z"
+   "lastOk": "2026-12-17T10:17:47.341Z"
   },
   "work-limit": {
-   "lastOk": "2026-12-16T14:45:20.980Z"
+   "lastOk": "2026-12-17T10:17:47.341Z"
   },
   "job-search-after": {
-   "lastOk": "2026-12-16T14:45:20.980Z"
+   "lastOk": "2026-12-17T10:17:47.341Z"
   },
   "anmeldung": {
    "lastOk": "2026-12-15T23:32:45.573Z"
@@ -75,39 +84,39 @@
    "lastOk": "2026-12-15T23:32:45.573Z"
   },
   "bw-fees": {
-   "lastOk": "2026-12-16T14:45:20.980Z"
+   "lastOk": "2026-12-17T10:17:47.341Z"
   },
   "tum-fees": {
-   "lastOk": "2026-12-16T14:45:20.980Z"
+   "lastOk": "2026-12-17T10:17:47.341Z"
   },
   "aps-process": {
-   "lastOk": "2026-12-16T14:45:20.980Z"
+   "lastOk": "2026-12-17T10:17:47.341Z"
   },
   "deutschlandstipendium": {
-   "lastOk": "2026-12-16T14:45:20.980Z"
+   "lastOk": "2026-12-17T10:17:47.341Z"
   },
   "daad-scholarships": {
-   "lastOk": "2026-12-16T14:45:20.980Z"
+   "lastOk": "2026-12-17T10:17:47.341Z"
   },
   "blue-card": {
-   "lastOk": "2026-12-16T14:45:20.980Z"
+   "lastOk": "2026-12-17T10:17:47.341Z"
   },
   "final-fail": {
-   "lastOk": "2026-12-16T14:45:20.980Z"
+   "lastOk": "2026-12-17T10:17:47.341Z"
   },
   "dw-german": {
-   "lastOk": "2026-12-16T14:45:20.980Z"
+   "lastOk": "2026-12-17T10:17:47.341Z"
   },
   "objection-deadline": {
    "lastOk": "2026-12-15T23:32:45.573Z"
   },
   "rundfunk-fee": {
-   "lastOk": "2026-12-16T14:45:20.980Z"
+   "lastOk": "2026-12-17T10:17:47.341Z"
   }
  },
  "live": {
   "dmat-who": {
-   "at": "2026-12-16T14:45:20.980Z",
+   "at": "2026-12-17T10:17:47.341Z",
    "sections": [
     {
      "source": "apsDmat",
@@ -130,7 +139,7 @@
    ]
   },
   "dmat-format": {
-   "at": "2026-12-16T14:45:20.980Z",
+   "at": "2026-12-17T10:17:47.341Z",
    "sections": [
     {
      "source": "dmatSite",
@@ -144,7 +153,7 @@
    ]
   },
   "dmat-score": {
-   "at": "2026-12-16T14:45:20.980Z",
+   "at": "2026-12-17T10:17:47.341Z",
    "sections": [
     {
      "source": "apsDmat",
@@ -158,7 +167,7 @@
    ]
   },
   "dmat-fee-dates": {
-   "at": "2026-12-16T14:45:20.980Z",
+   "at": "2026-12-17T10:17:47.341Z",
    "sections": [
     {
      "source": "dmatSite",
@@ -177,7 +186,7 @@
       "Application deadline",
       "13 March 2027",
       "dMAT test date",
-      "05 April 2027",
+      "12 April 2027",
       "Release of results"
      ]
     },

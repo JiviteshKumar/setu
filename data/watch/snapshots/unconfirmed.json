@@ -1,11 +1,20 @@
 {
- "ecb": {
-  "key": "ecb",
-  "sourceName": "European Central Bank – euro reference rates",
-  "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
+ "tumFees": {
+  "key": "tumFees",
+  "sourceName": "TUM – tuition fees for students from non-EU countries",
+  "url": "https://www.tum.de/en/studies/fees/tuition",
   "added": [],
   "removed": [],
   "brokenFacts": [],
-  "firstSeen": "2026-12-16T14:45:20.785Z"
+  "firstSeen": "2026-12-17T10:17:47.104Z"
+ },
+ "rundfunk": {
+  "key": "rundfunk",
+  "sourceName": "ARD ZDF Deutschlandradio Beitragsservice",
+  "url": "https://www.rundfunkbeitrag.de/",
+  "added": [],
+  "removed": [],
+  "brokenFacts": [],
+  "firstSeen": "2026-12-17T10:17:47.104Z"
  }
 }
