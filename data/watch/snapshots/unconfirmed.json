@@ -1,4 +1,13 @@
 {
+ "bwFees": {
+  "key": "bwFees",
+  "sourceName": "Baden-Württemberg Ministry of Science – fees for international students",
+  "url": "https://mwk.baden-wuerttemberg.de/de/hochschulen-studium/studieren-in-bw/studienfinanzierung/gebuehren-fuer-internationale-studierende-und-zweitstudium/tuition-fees-for-international-students",
+  "added": [],
+  "removed": [],
+  "brokenFacts": [],
+  "firstSeen": "2026-12-18T09:58:41.223Z"
+ },
  "tumFees": {
   "key": "tumFees",
   "sourceName": "TUM – tuition fees for students from non-EU countries",
@@ -6,15 +15,15 @@
   "added": [],
   "removed": [],
   "brokenFacts": [],
-  "firstSeen": "2026-12-17T10:17:47.104Z"
+  "firstSeen": "2026-12-18T09:58:41.223Z"
  },
- "rundfunk": {
-  "key": "rundfunk",
-  "sourceName": "ARD ZDF Deutschlandradio Beitragsservice",
-  "url": "https://www.rundfunkbeitrag.de/",
+ "enbBremen": {
+  "key": "enbBremen",
+  "sourceName": "University of Bremen – definitively failed (endgültig nicht bestanden)",
+  "url": "https://www.uni-bremen.de/studium/starten-studieren/pruefungen/endgueltig-nicht-bestanden",
   "added": [],
   "removed": [],
   "brokenFacts": [],
-  "firstSeen": "2026-12-17T10:17:47.104Z"
+  "firstSeen": "2026-12-18T09:58:41.223Z"
  }
 }
