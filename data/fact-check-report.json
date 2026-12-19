@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-18T09:58:41.434Z",
+ "checkedAt": "2026-12-19T09:31:57.061Z",
  "facts": 21,
  "sources": 30,
  "skipped": [
@@ -7,24 +7,16 @@
  ],
  "problems": [
   {
-   "source": "https://www.gesetze-im-internet.de/bmg/__17.html",
-   "problem": "source unreachable: fetch failed (UND_ERR_CONNECT_TIMEOUT)"
-  },
-  {
-   "source": "https://www.gesetze-im-internet.de/sgb_5/__5.html",
-   "problem": "source unreachable: fetch failed (UND_ERR_CONNECT_TIMEOUT)"
+   "source": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/",
+   "problem": "source unreachable: HTTP 503"
   },
   {
    "source": "https://www.hochschulkompass.de/hochschulen/downloads.html",
    "problem": "source unreachable: HTTP 503"
   },
   {
-   "source": "https://www.gesetze-im-internet.de/vwgo/__70.html",
-   "problem": "source unreachable: fetch failed (UND_ERR_CONNECT_TIMEOUT)"
-  },
-  {
-   "source": "https://www.gesetze-im-internet.de/vwgo/__58.html",
-   "problem": "source unreachable: fetch failed (UND_ERR_CONNECT_TIMEOUT)"
+   "source": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/",
+   "problem": "source unreachable: HTTP 503"
   },
   {
    "fact": "dmat-who",
@@ -46,10 +38,10 @@
    ]
   },
   "dmat-format": {
-   "lastOk": "2026-12-18T09:58:41.434Z"
+   "lastOk": "2026-12-19T09:31:57.061Z"
   },
   "dmat-score": {
-   "lastOk": "2026-12-18T09:58:41.434Z"
+   "lastOk": "2026-12-19T09:31:57.061Z"
   },
   "dmat-fee-dates": {
    "lastOk": "2026-12-16T14:45:20.980Z",
@@ -59,60 +51,60 @@
    ]
   },
   "blocked-account": {
-   "lastOk": "2026-12-18T09:58:41.434Z"
+   "lastOk": "2026-12-19T09:31:57.061Z"
   },
   "visa-portal-aps": {
-   "lastOk": "2026-12-18T09:58:41.434Z"
+   "lastOk": "2026-12-19T09:31:57.061Z"
   },
   "remonstration": {
-   "lastOk": "2026-12-18T09:58:41.434Z"
+   "lastOk": "2026-12-19T09:31:57.061Z"
   },
   "work-limit": {
-   "lastOk": "2026-12-18T09:58:41.434Z"
+   "lastOk": "2026-12-19T09:31:57.061Z"
   },
   "job-search-after": {
-   "lastOk": "2026-12-18T09:58:41.434Z"
+   "lastOk": "2026-12-19T09:31:57.061Z"
   },
   "anmeldung": {
-   "lastOk": "2026-12-15T23:32:45.573Z"
+   "lastOk": "2026-12-19T09:31:57.061Z"
   },
   "student-insurance-30": {
-   "lastOk": "2026-12-15T23:32:45.573Z"
+   "lastOk": "2026-12-19T09:31:57.061Z"
   },
   "bw-fees": {
-   "lastOk": "2026-12-18T09:58:41.434Z"
+   "lastOk": "2026-12-19T09:31:57.061Z"
   },
   "tum-fees": {
-   "lastOk": "2026-12-18T09:58:41.434Z"
+   "lastOk": "2026-12-19T09:31:57.061Z"
   },
   "aps-process": {
-   "lastOk": "2026-12-18T09:58:41.434Z"
+   "lastOk": "2026-12-19T09:31:57.061Z"
   },
   "deutschlandstipendium": {
-   "lastOk": "2026-12-18T09:58:41.434Z"
+   "lastOk": "2026-12-19T09:31:57.061Z"
   },
   "daad-scholarships": {
    "lastOk": "2026-12-18T09:58:41.434Z"
   },
   "blue-card": {
-   "lastOk": "2026-12-18T09:58:41.434Z"
+   "lastOk": "2026-12-19T09:31:57.061Z"
   },
   "final-fail": {
-   "lastOk": "2026-12-18T09:58:41.434Z"
+   "lastOk": "2026-12-19T09:31:57.061Z"
   },
   "dw-german": {
-   "lastOk": "2026-12-18T09:58:41.434Z"
+   "lastOk": "2026-12-19T09:31:57.061Z"
   },
   "objection-deadline": {
-   "lastOk": "2026-12-15T23:32:45.573Z"
+   "lastOk": "2026-12-19T09:31:57.061Z"
   },
   "rundfunk-fee": {
-   "lastOk": "2026-12-18T09:58:41.434Z"
+   "lastOk": "2026-12-19T09:31:57.061Z"
   }
  },
  "live": {
   "dmat-who": {
-   "at": "2026-12-18T09:58:41.434Z",
+   "at": "2026-12-19T09:31:57.061Z",
    "sections": [
     {
      "source": "apsDmat",
@@ -135,7 +127,7 @@
    ]
   },
   "dmat-format": {
-   "at": "2026-12-18T09:58:41.434Z",
+   "at": "2026-12-19T09:31:57.061Z",
    "sections": [
     {
      "source": "dmatSite",
@@ -149,7 +141,7 @@
    ]
   },
   "dmat-score": {
-   "at": "2026-12-18T09:58:41.434Z",
+   "at": "2026-12-19T09:31:57.061Z",
    "sections": [
     {
      "source": "apsDmat",
@@ -163,7 +155,7 @@
    ]
   },
   "dmat-fee-dates": {
-   "at": "2026-12-18T09:58:41.434Z",
+   "at": "2026-12-19T09:31:57.061Z",
    "sections": [
     {
      "source": "dmatSite",
