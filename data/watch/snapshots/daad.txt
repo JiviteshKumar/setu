@@ -1,46 +1,21 @@
-DAAD - International Programmes - Homepage
-More information on daad.de
-DAAD database on admission requirements
-International Programmes in Germany 2026/2027
-Cross-faculty graduate and research school
-Joint degree / double degree programme
-Agricultural and Forest Sciences
-Humanities and Social Sciences
-Language and Cultural Studies
-Mathematics, Natural Sciences
-Medicine, Health Sciences
-Participating institutions
-Germany is a popular study destination by international standards. The many excellent universities and
-research institutions offer a wide range of studies and courses across all subject areas. For international
-students English-language study programmes with special support services are of particular interest.
-Are you looking for English-language bachelor’s degree programmes in various subjects ? Would you like
-to study an English-language master’s degree in engineering
-or in law, economics and social sciences ? You
-will find what you are looking for here.
-The database "International Programmes in Germany" supports you in your search for your ideal study
-programme. Here you will find internationally oriented study programmes offered by German universities
-and research institutions at Bachelor's, Master's and PhD level, graduate schools as well as language and
-short courses and preparatory courses.
-Programmes and courses are published that are geared towards you as an international student in terms
-of content and language as well as their offers - e.g. by:
-- English language of instruction
-- special support services (e.g. buddy programmes)
-- extracurricular leisure activities
-- international elements (in the curriculum, stays abroad, international guest lecturers, etc.)
-The database allows you to search specifically for programmes:
-In addition to a free-text search, you can use the available filters to narrow down the results, e.g. by course
-type, subject, language and location as well as "Tuition fees".
-The "International Programmes in Germany" also offer a convenient watchlist to bookmark programmes
-that interest you. Language courses that offer DAAD
-university summer course scholarships are marked with a in the database and can also be filtered.
-Are you looking exclusively for language and short courses and would like to have them displayed in
-German? Visit www.summerschools.de .
-Information for higher education institutions
-Declaration on accessibility
-Report accessibility issue
-We need your help to improve our website!
-Dear students and all interested parties,
-we are re-designing our website and want to include you in the process.
-Please fill out a short questionnaire. This will only take a few minutes,
-but will help us tremendously to determine how we can improve the usability of our website.
-Thank you very much for your support!
+DAAD – Deutscher Akademischer Austauschdienst – German Academic Exchange Service
+Informationen über einen Cyberangriff mit Datenschutzvorfall
+Nachdem der DAAD am 17.12. Opfer eines Cyberangriffs wurde, halten wir Sie auf dieser Seite auf dem Laufenden. Weitere Informationen werden sukzessive zur Verfügung gestellt. Hier finden Sie weitere Informationen für Geförderte des DAAD , für geförderte Hochschulen und zu Erasmus+ .
+Am 17.12. wurden die IT-Systeme des DAAD Opfer von Cyberangriffen durch unbefugte Externe. Dabei ist es gelungen, in die Systeme des DAAD einzudringen; im Monitoring-Tool, auf der Lehr-Lern-Plattform und im Identitätsmanagementsystem des DAAD kam es zu Datenschutzvorfällen (Abfluss von Nutzendendaten). Der DAAD hat daraufhin alle gefährdeten Systeme vom Netz genommen, um eine weitere Kompromittierung zu verhindern. Soweit wir bisher sagen können, sind keine Daten aus dem Fördermanagement des DAAD abgeflossen. Bei den abgeflossenen Daten handelt es sich nach bisherigem Kenntnisstand um Mailadressen, Inhalte der Lehr-Lernplattform und übergreifende Daten des Monitoring-Tools. Ob Passwörter betroffen sind, können wir im Moment noch nicht genau sagen.
+Der DAAD hat unmittelbar nach den Angriffen reagiert und umfangreiche Sicherheitsmaßnahmen umgesetzt. Das Krisenteam des DAAD arbeitet kontinuierlich an der Aufklärung und an der Wiederherstellung eines sicheren Betriebs der IT-Systeme. Konkret:
+Alle gefährdeten Webseiten und IT-Systeme wurden vom Netz genommen, um weiteren Schaden zu verhindern. Diese bleiben über den Jahreswechsel abgeschaltet.
+Die zuständigen Behörden wurden fristgerecht über die Datenschutzvorfälle informiert.
+Der DAAD arbeitet eng mit Cybersicherheitsexperten und Cyberforensikern zusammen, um das Ausmaß des Angriffs und die Schwachstellen der Systeme genauer zu analysieren.
+Der DAAD arbeitet außerdem mit den zuständigen Strafverfolgungsbehörden zur Aufklärung der Vorfälle zusammen.
+Diejenigen, die von dem Datenschutzvorfall im Monitoring-Tool direkt betroffen sind, werden im Rahmen des Möglichen von der Mailadresse datenschutz@info.daad-newsletter.de informiert. Alternativ finden sie hier weitere Informationen .
+Diejenigen, die von dem Datenschutzvorfall auf der Lehr-Lernplattform und im Identitätsmanagementsystem des DAAD betroffen sind, finden hier weitere Informationen.
+Was bedeutet die Abschaltung der Systeme für die Zusammenarbeit mit dem DAAD?
+Der DAAD hat auch das System abgeschaltet, über das Hochschulen oder Studierende sich auf DAAD-Stipendien und Projektförderungen bewerben können. Das bedeutet, dass aktuell keine Bewerbungen eingereicht werden können.
+Bewerbungsfristen, die bis zum 10. Januar auslaufen, werden verlängert. Entsprechende Details werde zu gegebener Zeit auf dieser Seite bekanntgegeben; sobald die Portale wieder funktionsfähig sind, wird der DAAD auch dort informieren.
+Auch eine Kommunikation über das DAAD-Portal ist derzeit nicht möglich. Bitte informieren Sie sich vor allem über diese Webseite; hier werden wir laufend neue Informationen einstellen.
+Ausschließlich für spezielle Rückfragen zum Datenschutz steht Ihnen datenschutz@daad.de zur Verfügung.
+Worauf sollten Sie verstärkt achten, wenn Sie mit dem DAAD zusammenarbeiten?
+Der DAAD rät zu erhöhter Aufmerksamkeit und dem Einhalten bekannter Vorsichtsmaßnahmen. Diese Maßnahmen umfassen insbesondere:
+Besondere Aufmerksamkeit gegenüber möglicherweise verdächtigen Kontaktversuchen per E-Mail, auch im DAAD-Kontext oder über DAAD-ähnliche E-Mailadressen. Grundsätzlich sollten niemals Bankdaten oder Passwörter preisgegeben werden.
+Kein Öffnen von verdächtigen E-Mails sowie kein Anklicken von Links in E-Mails unbekannter oder verdächtiger Absender.
+Weitere Hinweise zum Thema Cybersicherheit finden Sie auch auf der Internetseite des Bundesamts für Sicherheit in der Informationstechnik unter www.bsi.bund.de .

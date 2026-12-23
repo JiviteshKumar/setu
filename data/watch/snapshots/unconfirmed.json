@@ -1,29 +1,44 @@
 {
- "tumFees": {
-  "key": "tumFees",
-  "sourceName": "TUM – tuition fees for students from non-EU countries",
-  "url": "https://www.tum.de/en/studies/fees/tuition",
-  "added": [],
-  "removed": [],
+ "daad": {
+  "key": "daad",
+  "sourceName": "DAAD International Programmes database",
+  "url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/",
+  "added": [
+   "Die zuständigen Behörden wurden fristgerecht über die Datenschutzvorfälle informiert.",
+   "Der DAAD hat auch das System abgeschaltet, über das Hochschulen oder Studierende sich auf DAAD-Stipendien und Projektförderungen bewerben können. Das bedeutet, dass aktuell keine Bewerbungen eingereicht werden können.",
+   "Bewerbungsfristen, die bis zum 10. Januar auslaufen, werden verlängert. Entsprechende Details werde zu gegebener Zeit auf dieser Seite bekanntgegeben; sobald die Portale wieder funktionsfähig sind, wird der DAAD auch dort informieren."
+  ],
+  "removed": [
+   "DAAD database on admission requirements",
+   "type, subject, language and location as well as \"Tuition fees\".",
+   "university summer course scholarships are marked with a in the database and can also be filtered."
+  ],
   "brokenFacts": [],
-  "firstSeen": "2026-12-22T10:40:03.535Z"
+  "firstSeen": "2026-12-23T10:34:46.338Z"
  },
- "ecb": {
-  "key": "ecb",
-  "sourceName": "European Central Bank – euro reference rates",
-  "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
-  "added": [],
-  "removed": [],
-  "brokenFacts": [],
-  "firstSeen": "2026-12-22T10:40:03.535Z"
- },
- "enbBremen": {
-  "key": "enbBremen",
-  "sourceName": "University of Bremen – definitively failed (endgültig nicht bestanden)",
-  "url": "https://www.uni-bremen.de/studium/starten-studieren/pruefungen/endgueltig-nicht-bestanden",
-  "added": [],
-  "removed": [],
-  "brokenFacts": [],
-  "firstSeen": "2026-12-22T10:40:03.535Z"
+ "daadScholarships": {
+  "key": "daadScholarships",
+  "sourceName": "DAAD scholarship database",
+  "url": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/",
+  "added": [
+   "Die zuständigen Behörden wurden fristgerecht über die Datenschutzvorfälle informiert.",
+   "Der DAAD hat auch das System abgeschaltet, über das Hochschulen oder Studierende sich auf DAAD-Stipendien und Projektförderungen bewerben können. Das bedeutet, dass aktuell keine Bewerbungen eingereicht werden können.",
+   "Bewerbungsfristen, die bis zum 10. Januar auslaufen, werden verlängert. Entsprechende Details werde zu gegebener Zeit auf dieser Seite bekanntgegeben; sobald die Portale wieder funktionsfähig sind, wird der DAAD auch dort informieren."
+  ],
+  "removed": [
+   "Scholarship Database - DAAD - Deutscher Akademischer Austauschdienst",
+   "Welcome to our scholarship database!",
+   "Here you will find information about our DAAD scholarship programmes for international students and",
+   "Do you have any questions about DAAD scholarships? You will find the answers here !",
+   "Disclaimer: The information on types of funding offered by other organisations has been compiled by the DAAD with the greatest possible care. Nevertheless, the DAAD cannot guarantee that the information is correct or complete. This is why you should contact the person named in the programme description to inquire about the current terms and conditions and about what the programme offers before you submit your application.",
+   "Please also take note of our important scholarship information ."
+  ],
+  "brokenFacts": [
+   {
+    "id": "daad-scholarships",
+    "title": "Search all scholarships in one place: the DAAD database"
+   }
+  ],
+  "firstSeen": "2026-12-23T10:34:46.338Z"
  }
 }
