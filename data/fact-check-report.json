@@ -1,11 +1,19 @@
 {
- "checkedAt": "2026-12-24T10:47:33.136Z",
+ "checkedAt": "2026-12-25T10:59:06.977Z",
  "facts": 21,
  "sources": 30,
  "skipped": [
   "https://www.goethe.de/ins/in/en/spr/prf.html (goethe.de blocks automated requests)"
  ],
  "problems": [
+  {
+   "source": "https://www.gesetze-im-internet.de/bmg/__17.html",
+   "problem": "source unreachable: fetch failed (UND_ERR_CONNECT_TIMEOUT)"
+  },
+  {
+   "source": "https://www.gesetze-im-internet.de/sgb_5/__5.html",
+   "problem": "source unreachable: fetch failed (UND_ERR_CONNECT_TIMEOUT)"
+  },
   {
    "source": "https://india.diplo.de/in-en/service/2756350-2756350",
    "problem": "source unreachable: HTTP 400"
@@ -19,20 +27,24 @@
    "problem": "source unreachable: HTTP 400"
   },
   {
-   "source": "https://www.tum.de/en/studies/fees/tuition",
-   "problem": "source unreachable: fetch failed (ETIMEDOUT)"
-  },
-  {
    "source": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/",
-   "problem": "source unreachable: fetch failed (UND_ERR_CONNECT_TIMEOUT)"
+   "problem": "source unreachable: HTTP 403"
   },
   {
    "source": "https://www.hochschulkompass.de/hochschulen/downloads.html",
    "problem": "source unreachable: HTTP 503"
   },
   {
-   "source": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/",
+   "source": "https://www.gesetze-im-internet.de/vwgo/__70.html",
    "problem": "source unreachable: fetch failed (UND_ERR_CONNECT_TIMEOUT)"
+  },
+  {
+   "source": "https://www.gesetze-im-internet.de/vwgo/__58.html",
+   "problem": "source unreachable: fetch failed (UND_ERR_CONNECT_TIMEOUT)"
+  },
+  {
+   "source": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/",
+   "problem": "source unreachable: HTTP 403"
   },
   {
    "source": "https://tiflis.diplo.de/ge-de/service/visum/2722112-2722112",
@@ -63,10 +75,10 @@
    ]
   },
   "dmat-format": {
-   "lastOk": "2026-12-24T10:47:33.136Z"
+   "lastOk": "2026-12-25T10:59:06.977Z"
   },
   "dmat-score": {
-   "lastOk": "2026-12-24T10:47:33.136Z"
+   "lastOk": "2026-12-25T10:59:06.977Z"
   },
   "dmat-fee-dates": {
    "lastOk": "2026-12-16T14:45:20.980Z",
@@ -85,10 +97,10 @@
    "lastOk": "2026-12-19T09:31:57.061Z"
   },
   "work-limit": {
-   "lastOk": "2026-12-24T10:47:33.136Z"
+   "lastOk": "2026-12-25T10:59:06.977Z"
   },
   "job-search-after": {
-   "lastOk": "2026-12-24T10:47:33.136Z"
+   "lastOk": "2026-12-25T10:59:06.977Z"
   },
   "anmeldung": {
    "lastOk": "2026-12-24T10:47:33.136Z"
@@ -97,16 +109,16 @@
    "lastOk": "2026-12-24T10:47:33.136Z"
   },
   "bw-fees": {
-   "lastOk": "2026-12-24T10:47:33.136Z"
+   "lastOk": "2026-12-25T10:59:06.977Z"
   },
   "tum-fees": {
-   "lastOk": "2026-12-23T10:34:46.491Z"
+   "lastOk": "2026-12-25T10:59:06.977Z"
   },
   "aps-process": {
-   "lastOk": "2026-12-24T10:47:33.136Z"
+   "lastOk": "2026-12-25T10:59:06.977Z"
   },
   "deutschlandstipendium": {
-   "lastOk": "2026-12-24T10:47:33.136Z"
+   "lastOk": "2026-12-25T10:59:06.977Z"
   },
   "daad-scholarships": {
    "lastOk": "2026-12-18T09:58:41.434Z",
@@ -119,21 +131,21 @@
    "lastOk": "2026-12-19T09:31:57.061Z"
   },
   "final-fail": {
-   "lastOk": "2026-12-24T10:47:33.136Z"
+   "lastOk": "2026-12-25T10:59:06.977Z"
   },
   "dw-german": {
-   "lastOk": "2026-12-24T10:47:33.136Z"
+   "lastOk": "2026-12-25T10:59:06.977Z"
   },
   "objection-deadline": {
    "lastOk": "2026-12-24T10:47:33.136Z"
   },
   "rundfunk-fee": {
-   "lastOk": "2026-12-24T10:47:33.136Z"
+   "lastOk": "2026-12-25T10:59:06.977Z"
   }
  },
  "live": {
   "dmat-who": {
-   "at": "2026-12-24T10:47:33.136Z",
+   "at": "2026-12-25T10:59:06.977Z",
    "sections": [
     {
      "source": "apsDmat",
@@ -156,7 +168,7 @@
    ]
   },
   "dmat-format": {
-   "at": "2026-12-24T10:47:33.136Z",
+   "at": "2026-12-25T10:59:06.977Z",
    "sections": [
     {
      "source": "dmatSite",
@@ -170,7 +182,7 @@
    ]
   },
   "dmat-score": {
-   "at": "2026-12-24T10:47:33.136Z",
+   "at": "2026-12-25T10:59:06.977Z",
    "sections": [
     {
      "source": "apsDmat",
@@ -184,7 +196,7 @@
    ]
   },
   "dmat-fee-dates": {
-   "at": "2026-12-24T10:47:33.136Z",
+   "at": "2026-12-25T10:59:06.977Z",
    "sections": [
     {
      "source": "dmatSite",
