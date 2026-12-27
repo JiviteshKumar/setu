@@ -387,6 +387,69 @@
     ],
     "removed": []
    }
+  },
+  {
+   "id": "auto-daad-2026-12-23",
+   "publishedAt": "2026-12-27T10:39:20.558Z",
+   "title": "Changed: DAAD International Programmes database",
+   "summary": "The official page changed (noticed on 23 Dec 2026 and still the same a day later). The changed lines are quoted below word for word; open the page for the full context.",
+   "severity": "info",
+   "audience": [
+    "planning"
+   ],
+   "sources": [
+    {
+     "name": "DAAD International Programmes database",
+     "url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/"
+    }
+   ],
+   "kind": "detected",
+   "quotes": {
+    "added": [
+     "Die zuständigen Behörden wurden fristgerecht über die Datenschutzvorfälle informiert.",
+     "Der DAAD hat auch das System abgeschaltet, über das Hochschulen oder Studierende sich auf DAAD-Stipendien und Projektförderungen bewerben können. Das bedeutet, dass aktuell keine Bewerbungen eingereicht werden können.",
+     "Bewerbungsfristen, die bis zum 10. Januar auslaufen, werden verlängert. Entsprechende Details werde zu gegebener Zeit auf dieser Seite bekanntgegeben; sobald die Portale wieder funktionsfähig sind, wird der DAAD auch dort informieren."
+    ],
+    "removed": [
+     "DAAD database on admission requirements",
+     "type, subject, language and location as well as \"Tuition fees\".",
+     "university summer course scholarships are marked with a in the database and can also be filtered."
+    ]
+   }
+  },
+  {
+   "id": "auto-daadScholarships-2026-12-23",
+   "publishedAt": "2026-12-27T10:39:20.558Z",
+   "title": "Changed: DAAD scholarship database",
+   "summary": "The official page changed (noticed on 23 Dec 2026), and it no longer contains wording that Setu's fact \"Search all scholarships in one place: the DAAD database\" relies on. Treat that fact as unconfirmed until it is updated, and read the official page.",
+   "severity": "important",
+   "audience": [
+    "planning"
+   ],
+   "sources": [
+    {
+     "name": "DAAD scholarship database",
+     "url": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/"
+    }
+   ],
+   "kind": "detected",
+   "quotes": {
+    "added": [
+     "Die zuständigen Behörden wurden fristgerecht über die Datenschutzvorfälle informiert.",
+     "Der DAAD hat auch das System abgeschaltet, über das Hochschulen oder Studierende sich auf DAAD-Stipendien und Projektförderungen bewerben können. Das bedeutet, dass aktuell keine Bewerbungen eingereicht werden können.",
+     "Bewerbungsfristen, die bis zum 10. Januar auslaufen, werden verlängert. Entsprechende Details werde zu gegebener Zeit auf dieser Seite bekanntgegeben; sobald die Portale wieder funktionsfähig sind, wird der DAAD auch dort informieren."
+    ],
+    "removed": [
+     "Scholarship Database - DAAD - Deutscher Akademischer Austauschdienst",
+     "Welcome to our scholarship database!",
+     "Here you will find information about our DAAD scholarship programmes for international students and",
+     "Do you have any questions about DAAD scholarships? You will find the answers here !",
+     "Please also take note of our important scholarship information ."
+    ]
+   },
+   "facts": [
+    "daad-scholarships"
+   ]
   }
  ]
 }
