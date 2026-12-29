@@ -1,1 +1,11 @@
-{}
+{
+ "blueCard": {
+  "key": "blueCard",
+  "sourceName": "German Foreign Office – EU Blue Card visa information (thresholds as of 2026)",
+  "url": "https://tiflis.diplo.de/ge-de/service/visum/2722112-2722112",
+  "added": [],
+  "removed": [],
+  "brokenFacts": [],
+  "firstSeen": "2026-12-29T11:28:19.149Z"
+ }
+}
