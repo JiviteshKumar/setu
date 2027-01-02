@@ -450,6 +450,30 @@
    "facts": [
     "daad-scholarships"
    ]
+  },
+  {
+   "id": "auto-apsDmat-2027-01-01",
+   "publishedAt": "2027-01-02T10:45:02.378Z",
+   "title": "Changed: APS India – dMAT for selected Master's applicants",
+   "summary": "The official page changed (noticed on 1 Jan 2027), and it no longer contains wording that Setu's fact \"dMAT: who needs it\" relies on. Treat that fact as unconfirmed until it is updated, and read the official page.",
+   "severity": "important",
+   "audience": [
+    "planning"
+   ],
+   "sources": [
+    {
+     "name": "APS India – dMAT for selected Master's applicants",
+     "url": "https://aps-india.de/dmat/"
+    }
+   ],
+   "kind": "detected",
+   "quotes": {
+    "added": [],
+    "removed": []
+   },
+   "facts": [
+    "dmat-who"
+   ]
   }
  ]
 }
